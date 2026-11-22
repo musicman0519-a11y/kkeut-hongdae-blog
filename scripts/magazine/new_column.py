@@ -1,7 +1,8 @@
-"""매거진 초안 변환기: drafts/magazine/src/<slug>.md → drafts/magazine/column-<slug>.html + entries.json
+"""매거진 초안 변환기: drafts/magazine/src/<slug>.md → drafts/magazine/column-<slug>.html + entries.json (+ 블로그판 뼈대)
 
-  python -X utf8 -I scripts/magazine/new_column.py            # src 전부 변환
-  python -X utf8 -I scripts/magazine/new_column.py <slug>...  # 지정한 것만
+  python -X utf8 -I scripts/magazine/new_column.py                 # src 전부 변환
+  python -X utf8 -I scripts/magazine/new_column.py <slug>...       # 지정한 것만
+  python -X utf8 -I scripts/magazine/new_column.py --blog <slug>   # drafts/blog/<slug>.md 뼈대도 출력(이미 있으면 안 덮음)
 
 원고 형식(마크다운 일부만):
   ---
@@ -12,11 +13,16 @@
   related: toning.html|토닝·색소 시술 보기   (하단 버튼, 생략하면 index.html#menu|시술메뉴 보기)
   date: 2026. 11.
   summary: 목록에 보일 요약(60~110자)
-  seotitle: (선택) <title>; 생략하면 "제목 | 홍대 끗 한의원 원장 칼럼"
-  seodesc:  (선택) description; 생략하면 summary + 꼬리말
+  seotitle / seodesc: (선택)
+  keywords: 홍대 레이저 제모, 제모 간격    (제목·본문에 1회 이상 있어야 함 — 없으면 경고)
+  reviewed: 2026-11-22                       (검토일 → 본문 첫 줄 "검토 … 원장 · 최종 검토일", Article JSON-LD dateModified)
+  photos: jemo-device-01, common-07          (필요한 사진 번호 — 검수 문서·블로그판에 전달, 페이지에는 안 들어감)
   ---
-  ## 소제목
+  ## 소제목(질문형)
   문단. 빈 줄로 구분. [글](링크) 와 **굵게** 만 지원.
+  ## 자주 묻는 질문
+  **Q. 질문?**
+  답 문단.                     ← Q/A 쌍은 FAQPage JSON-LD 로도 들어간다(본문과 같은 문장)
 
 템플릿은 사이트의 column-jemo-shaving.html(그때그때 읽음) → 공통 블록이 사이트와 같다.
 """
@@ -34,8 +40,11 @@ import build as B  # noqa: E402
 ROOT = B.ROOT
 SRC = ROOT / "drafts" / "magazine" / "src"
 OUT = ROOT / "drafts" / "magazine"
+BLOG = ROOT / "drafts" / "blog"
 TEMPLATE = B.SITE / "column-jemo-shaving.html"
 TAIL = " 홍대 끗 한의원 원장 칼럼. 홍대·합정·신촌 피부 시술, 끗 한의원."
+CLINIC = "홍대 끗 한의원"
+DOCTOR = "강민구"
 
 
 def parse(md: str) -> tuple[dict, str]:
@@ -47,8 +56,8 @@ def parse(md: str) -> tuple[dict, str]:
         meta[k.strip()] = v.strip()
     for k in ("title", "category", "date", "summary"):
         assert meta.get(k), f"머리말 {k} 없음"
-    meta["concerns"] = [x.strip() for x in meta.get("concerns", "").split(",") if x.strip()]
-    meta["treatments"] = [x.strip() for x in meta.get("treatments", "").split(",") if x.strip()]
+    for k in ("concerns", "treatments", "keywords", "photos"):
+        meta[k] = [x.strip() for x in meta.get(k, "").split(",") if x.strip()]
     return meta, m.group(2).strip()
 
 
@@ -59,20 +68,52 @@ def inline(t: str) -> str:
     return t
 
 
-def body_html(body: str) -> str:
-    out = []
-    for block in re.split(r"\n\s*\n", body):
-        block = block.strip()
-        if not block:
-            continue
+def body_and_faq(body: str) -> tuple[str, list[tuple[str, str]]]:
+    """본문 HTML 과 FAQ(Q, A) 목록. '**Q. …**' 블록 다음 문단이 답."""
+    out, faqs = [], []
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", body) if b.strip()]
+    i = 0
+    while i < len(blocks):
+        block = blocks[i]
         if block.startswith("## "):
             out.append(f'<h2 class="kr text-[21px] font-bold !mt-10">{inline(block[3:])}</h2>')
+        elif block.startswith("### "):
+            out.append(f'<h3 class="kr text-[17px] font-bold !mt-7">{inline(block[4:])}</h3>')
         elif block.startswith("- "):
             items = "".join(f"<li>{inline(ln[2:].strip())}</li>" for ln in block.splitlines() if ln.startswith("- "))
             out.append(f'<ul class="list-disc pl-5 space-y-1.5">{items}</ul>')
+        elif re.match(r"\*\*Q\.", block):
+            q = re.sub(r"^\*\*(.+?)\*\*$", r"\1", block).strip()
+            a = blocks[i + 1] if i + 1 < len(blocks) and not blocks[i + 1].startswith(("## ", "### ", "**Q.")) else ""
+            out.append(f'<h3 class="kr text-[17px] font-bold !mt-7">{inline(q)}</h3>')
+            if a:
+                out.append("<p>" + inline(a).replace("\n", "<br>") + "</p>")
+                i += 1
+            faqs.append((re.sub(r"^Q\.\s*", "", q), re.sub(r"\s+", " ", a)))
         else:
             out.append("<p>" + inline(block).replace("\n", "<br>") + "</p>")
-    return "\n".join(out)
+        i += 1
+    return "\n".join(out), faqs
+
+
+def jsonld(meta: dict, url: str, faqs: list[tuple[str, str]], reviewed: str) -> str:
+    art = {
+        "@context": "https://schema.org", "@type": "Article",
+        "headline": meta["title"], "description": meta["summary"],
+        "mainEntityOfPage": url, "inLanguage": "ko",
+        "author": {"@type": "Person", "name": f"{DOCTOR} 원장", "jobTitle": "한의사", "worksFor": {"@type": "MedicalClinic", "name": CLINIC}},
+        "reviewedBy": {"@type": "Person", "name": f"{DOCTOR} 원장"},
+        "publisher": {"@type": "MedicalClinic", "name": CLINIC, "url": B.BASE_URL},
+    }
+    if reviewed:
+        art["dateModified"] = reviewed
+    blocks = [art]
+    if faqs:
+        blocks.append({
+            "@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs],
+        })
+    return "\n".join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' for b in blocks)
 
 
 def _sub1(text: str, pattern: str, repl, what: str) -> str:
@@ -81,7 +122,7 @@ def _sub1(text: str, pattern: str, repl, what: str) -> str:
     return text
 
 
-def render(slug: str, meta: dict, body: str, d: dict, template: str) -> str:
+def render(slug: str, meta: dict, body: str, d: dict, template: str) -> tuple[str, dict]:
     assert meta["category"] in d["_cats"], f"{slug}: 모르는 카테고리"
     for c in meta["concerns"]:
         assert c in d["_cons"], f"{slug}: 모르는 고민 태그 {c}"
@@ -93,6 +134,10 @@ def render(slug: str, meta: dict, body: str, d: dict, template: str) -> str:
     seodesc = meta.get("seodesc") or (meta["summary"] + TAIL)
     rel_href, _, rel_name = (meta.get("related") or "index.html#menu|시술메뉴 보기").partition("|")
     post = {"slug": slug, **{k: meta[k] for k in ("title", "category", "concerns", "treatments", "date", "summary")}}
+    html_body, faqs = body_and_faq(body)
+    reviewed = meta.get("reviewed", "")
+    if reviewed:
+        html_body = (f'<p class="text-[12.5px] text-black/45 !mt-0">검토 {CLINIC} 원장 {DOCTOR} · 최종 검토일 {escape(reviewed)}</p>\n' + html_body)
 
     t = template
     t = _sub1(t, r"<title>.*?</title>", f"<title>{escape(seotitle)}</title>", "title")
@@ -101,18 +146,49 @@ def render(slug: str, meta: dict, body: str, d: dict, template: str) -> str:
     t = _sub1(t, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{escape(seotitle, quote=True)}">', "og:title")
     t = _sub1(t, r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{escape(seodesc, quote=True)}">', "og:description")
     t = _sub1(t, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', "og:url")
+    # 템플릿에 남아 있을 수 있는 옛 Article/FAQ JSON-LD 제거 후 새로 삽입(og:image 줄 뒤)
+    t = re.sub(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "(?:Article|FAQPage)".*?</script>\n', "", t, flags=re.S)
+    t = _sub1(t, r'(<meta name="twitter:card" content="[^"]*">\n)', lambda m: m.group(1) + jsonld(meta, url, faqs, reviewed) + "\n", "twitter:card(JSON-LD 삽입점)")
     t = _sub1(t, r"<!-- mg:cat -->\n.*?<!-- /mg:cat -->", f"<!-- mg:cat -->\n{B.frag_cat(d, post)}\n<!-- /mg:cat -->", "mg:cat")
     t = _sub1(t, r"<h1([^>]*)>.*?</h1>", lambda m: f'<h1{m.group(1)}>{escape(meta["title"])}</h1>', "h1")
     t = _sub1(t, r"<!-- mg:byline -->\n.*?<!-- /mg:byline -->", f"<!-- mg:byline -->\n{B.frag_byline(d, post)}\n<!-- /mg:byline -->", "mg:byline")
     t = _sub1(t, r'(<div class="kr mt-9 space-y-5 text-\[15\.5px\] leading-\[1\.95\] text-black/80">).*?(</div>\n  <div class="mt-12 flex flex-wrap gap-3">)',
-              lambda m: m.group(1) + "\n" + body_html(body) + "\n  " + m.group(2), "본문")
+              lambda m: m.group(1) + "\n" + html_body + "\n  " + m.group(2), "본문")
     t = _sub1(t, r'<a href="[^"]*" class="rounded-xl bg-(?:ink|\[#1a1a1a\])[^>]*>[^<]*</a>',
               lambda m: re.sub(r'href="[^"]*"', f'href="{rel_href}"', re.sub(r">[^<]*</a>$", f">{escape(rel_name)}</a>", m.group(0))), "관련 시술 버튼")
     t = _sub1(t, r"<!-- mg:next -->\n.*?<!-- /mg:next -->", "<!-- mg:next -->\n<!-- /mg:next -->", "mg:next")
-    return t
+
+    text = re.sub(r"<[^>]+>", "", html_body)
+    info = {
+        "chars": len(re.sub(r"\s", "", text)),
+        "h2": len(re.findall(r"^## ", body, re.M)),
+        "faq": len(faqs),
+        "booking": "index.html#booking" in body,
+        "treatment_link": (any(x in body for x in meta["treatments"]) if meta["treatments"] else None),
+        "individual": "개인차" in body,
+        "kw_missing": [k for k in meta["keywords"] if k not in meta["title"] and k not in body],
+        "kw_title": [k for k in meta["keywords"] if k in meta["title"]],
+    }
+    return t, info
+
+
+def blog_skeleton(slug: str, meta: dict, body: str) -> str:
+    h2s = [ln[3:].strip() for ln in body.splitlines() if ln.startswith("## ") and "자주 묻는" not in ln][:3]
+    lead = next((b.strip() for b in re.split(r"\n\s*\n", body) if b.strip() and not b.startswith(("#", "**Q.", "- "))), "")
+    tags = " ".join("#" + k.replace(" ", "") for k in meta["keywords"][:4]) + " #끗한의원"
+    sec = "\n\n".join(f"## {h}\n\n(원문과 다른 문장으로 3~5문장) [사진: ]" for h in h2s)
+    return (f"# {meta['title']} — 끗한의원 홍대점\n\n"
+            f"(환자 말로 시작하는 3줄: 질문 → 결론 → 이 글이 다루는 것. 원문 리드 참고: {lead[:80]}…)\n\n"
+            f"{sec}\n\n"
+            f"자세한 기준은 홈페이지 글에서 → {B.BASE_URL}/column-{slug}.html\n"
+            f"예약: https://m.booking.naver.com/booking/16/bizes/1709231 · [지도: 끗한의원]\n\n"
+            f"{tags}\n\n"
+            f"사진 번호: {', '.join(meta['photos']) or '(없음)'}\n")
 
 
 def main(argv: list[str]) -> int:
+    blog = "--blog" in argv
+    argv = [a for a in argv if a != "--blog"]
     d = B.load()
     template = TEMPLATE.read_bytes().decode("utf-8").replace("\r\n", "\n")
     assert "\r\n" not in template
@@ -123,14 +199,26 @@ def main(argv: list[str]) -> int:
     for f in files:
         slug = f.stem
         meta, body = parse(f.read_text(encoding="utf-8"))
-        html = render(slug, meta, body, d, template)
+        html, info = render(slug, meta, body, d, template)
         (OUT / f"column-{slug}.html").write_bytes(html.encode("utf-8"))
         entries.append({"slug": slug, **{k: meta[k] for k in ("title", "category", "concerns", "treatments", "date", "summary")}})
-        text = re.sub(r"<[^>]+>", "", body_html(body))
-        chars = len(re.sub(r"\s", "", text))
-        h2 = len(re.findall(r"^## ", body, re.M))
-        links = ("index.html#booking" in body, any(t in body for t in meta["treatments"]) if meta["treatments"] else None)
-        print(f"{slug}: 본문 {chars}자(공백 제외), h2 {h2}개, 예약 링크 {links[0]}, 시술 링크 {links[1]}, 개인차 문장 {'개인차' in body}")
+        warn = []
+        if info["kw_missing"]:
+            warn.append(f"키워드 없음 {info['kw_missing']}")
+        if meta["keywords"] and not info["kw_title"]:
+            warn.append("제목에 키워드 없음")
+        if not 1200 <= info["chars"] <= 1800 and meta.get("reviewed"):
+            warn.append(f"글자 수 {info['chars']} (1,200~1,800 권장)")
+        print(f"{slug}: 본문 {info['chars']}자, h2 {info['h2']}, FAQ {info['faq']}, 예약 링크 {info['booking']}, 시술 링크 {info['treatment_link']}, 개인차 {info['individual']}"
+              + (" | 경고: " + "; ".join(warn) if warn else ""))
+        if blog:
+            BLOG.mkdir(parents=True, exist_ok=True)
+            bp = BLOG / f"{slug}.md"
+            if bp.exists():
+                print(f"  blog: {bp.name} 이미 있음(안 덮음)")
+            else:
+                bp.write_text(blog_skeleton(slug, meta, body), encoding="utf-8")
+                print(f"  blog: {bp.name} 뼈대 생성")
     if not argv:
         (OUT / "entries.json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"entries.json: {len(entries)}편")
