@@ -10,6 +10,8 @@
 !/scripts/
 !/docs/
 !/drafts/
+/drafts/photos/*/raw/
+/drafts/photos/*/processed/
 !/data/
 /data/*
 !/data/magazine/
@@ -19,6 +21,8 @@
 !/data/admon/clinics.csv
 !/data/admon/rules.csv
 !/data/admon/codes.csv
+!/data/mainsite/
+/data/mainsite/cache/
 
 # 어디에 있든 막는 것
 *.xlsx

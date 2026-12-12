@@ -66,4 +66,6 @@
 1. 어드민(`kkeut_admin.html`)에서 글 작성 → 카테고리·태그 선택 → 「발행 파일 만들기」.
 2. 내려받은 `column-<slug>.html` 을 `kkeut_seo_site/` 에 넣고, 어드민이 보여 준 JSON 항목을 `data/magazine/posts.json` 의 `posts` 맨 위에 붙인다.
 3. `python -X utf8 -I scripts/magazine/build.py` 실행 → 매거진 홈·허브·첫 화면·시술 페이지·sitemap 이 갱신된다.
+   - 칼럼 템플릿에는 `mg:cat`·`mg:byline`·`mg:author`(하단 "이 글을 쓴 곳" 원장 카드, 2026-12-08 추가)·`mg:next` 네 자리가 있어야 한다. 어드민·`new_column.py` 가 만드는 파일에는 이미 들어 있다. 카드 문구는 posts.json 의 `author`·`author_line`.
+   - 매거진 홈 제목 아래 병원 사진 띠(`#mg-intro`)는 마커 밖이라 columns.html 에서 손으로 고치고 build.py 로 허브 5쪽에 복사한다. 사진은 `assets/magazine/_common/`(원본 번호는 `drafts/photos/common.csv`).
 4. `python -X utf8 -I scripts/check_theme.py check` 로 확인 뒤 기준선 재저장.

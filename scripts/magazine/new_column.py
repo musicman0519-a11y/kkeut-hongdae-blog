@@ -58,7 +58,17 @@ def parse(md: str) -> tuple[dict, str]:
         assert meta.get(k), f"머리말 {k} 없음"
     for k in ("concerns", "treatments", "keywords", "photos"):
         meta[k] = [x.strip() for x in meta.get(k, "").split(",") if x.strip()]
+    for t in meta["treatments"]:
+        assert t == "all" or t in {x["file"] for x in B.load()["treatments"]}, f"모르는 시술 {t}"
     return meta, m.group(2).strip()
+
+
+def image_entry(slug: str, meta: dict) -> dict:
+    """고정 썸네일: kkeut_seo_site/assets/magazine/<slug>/<slug>-01.webp 가 있으면 image·image_alt 를 돌려준다(없으면 빈 dict)."""
+    rel = f"assets/magazine/{slug}/{slug}-01.webp"
+    if not (B.SITE / rel).exists():
+        return {}
+    return {"image": rel, "image_alt": meta.get("image_alt") or meta["title"]}
 
 
 def inline(t: str) -> str:
@@ -156,6 +166,7 @@ def render(slug: str, meta: dict, body: str, d: dict, template: str) -> tuple[st
               lambda m: m.group(1) + "\n" + html_body + "\n  " + m.group(2), "본문")
     t = _sub1(t, r'<a href="[^"]*" class="rounded-xl bg-(?:ink|\[#1a1a1a\])[^>]*>[^<]*</a>',
               lambda m: re.sub(r'href="[^"]*"', f'href="{rel_href}"', re.sub(r">[^<]*</a>$", f">{escape(rel_name)}</a>", m.group(0))), "관련 시술 버튼")
+    t = _sub1(t, r"<!-- mg:author -->\n.*?<!-- /mg:author -->", f"<!-- mg:author -->\n{B.frag_author(d)}\n<!-- /mg:author -->", "mg:author")
     t = _sub1(t, r"<!-- mg:next -->\n.*?<!-- /mg:next -->", "<!-- mg:next -->\n<!-- /mg:next -->", "mg:next")
 
     text = re.sub(r"<[^>]+>", "", html_body)
@@ -201,7 +212,7 @@ def main(argv: list[str]) -> int:
         meta, body = parse(f.read_text(encoding="utf-8"))
         html, info = render(slug, meta, body, d, template)
         (OUT / f"column-{slug}.html").write_bytes(html.encode("utf-8"))
-        entries.append({"slug": slug, **{k: meta[k] for k in ("title", "category", "concerns", "treatments", "date", "summary")}})
+        entries.append({"slug": slug, **{k: meta[k] for k in ("title", "category", "concerns", "treatments", "date", "summary")}, **image_entry(slug, meta)})
         warn = []
         if info["kw_missing"]:
             warn.append(f"키워드 없음 {info['kw_missing']}")

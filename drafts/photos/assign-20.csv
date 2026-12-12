@@ -1,0 +1,67 @@
+slug,n,role,source,focus,adjust,note
+jemo-interval,1,hero,2026-11-28/6W9A4184.jpg,,,아포지 플러스 핸드피스 클로즈업
+jemo-interval,2,body,2026-11-28/6W9A4193.jpg,,,원장 시술 전신
+jemo-interval,3,body,2026-11-28/6W9A4178.jpg,,,본체+시술(device-01 임시)
+jemo-pain,1,hero,2026-11-28/6W9A4181.jpg,,,원장 시술 보안경·본체
+jemo-pain,2,body,2026-11-28/6W9A4185.jpg,,,핸드피스+쿨링 튜브
+jemo-pain,3,body,2026-11-28/6W9A4137.jpg,,,원장 상담
+jemo-facial,1,hero,2026-11-28/6W9A4081.jpg,,,직원 상담 거울
+jemo-facial,2,body,2026-11-28/6W9A4192.jpg,,,핸드피스 클로즈업
+jemo-facial,3,body,2026-11-28/6W9A4180.jpg,,,보안경 시술 장면
+jemo-brazilian,1,hero,2026-11-28/6W9A4152.jpg,,,원장 상담
+jemo-brazilian,2,body,2026-11-28/6W9A4186.jpg,,,핸드피스 클로즈업
+jemo-brazilian,3,body,2026-11-28/6W9A3946.jpg,,,복도→시술실
+jemo-permanent,1,hero,2026-11-28/6W9A4191.jpg,,,핸드피스+턱
+jemo-permanent,2,body,2026-11-28/6W9A4196.jpg,,,원장 시술 전신
+jemo-permanent,3,body,2026-11-28/6W9A4241.jpg,,,원장 프로필
+lifting-devices,1,hero,blog-equipment/01_온다/온다_01_본체전체_로고.jpg,"0.5,0.5",,온다 본체(예외·2차 뒤 교체)
+lifting-devices,2,body,blog-equipment/02_포텐자/포텐자_03_화면_POTENZA.jpg,,bright=1.2,POTENZA 화면
+lifting-devices,3,body,2026-11-28/6W9A3945.jpg,,,포텐자·슈링크 인증 명판
+lifting-jawline,1,hero,2026-11-28/6W9A4143.jpg,,,원장 상담 거울(블러본)
+lifting-jawline,2,body,2026-11-28/6W9A4225.jpg,,,인모드 시술(블러본)
+lifting-jawline,3,body,2026-11-28/6W9A3946.jpg,,,시술실
+lifting-aftercare,1,hero,2026-11-28/6W9A4382.jpg,,,마킹 뒤 젤(블러본)
+lifting-aftercare,2,body,2026-11-28/6W9A4219.jpg,,,크라이오 진정 관리(블러본)
+lifting-aftercare,3,body,blog-equipment/05_크라이오_더마쿨/크라이오_더마쿨_02_본체_젤.jpg,,,크라이오 더마쿨 본체+젤
+lifting-body,1,hero,blog-equipment/01_온다/온다_10_시술실_장비.jpg,"0.5,0.55",,온다 시술실(예외)
+lifting-body,2,body,2026-11-28/6W9A4235.jpg,,,인모드 BodyFX 화면
+lifting-body,3,body,blog-equipment/01_온다/온다_04_화면_DEKA_onda.jpg,,,DEKA 온다 화면
+toning-pico,1,hero,2026-11-28/6W9A3947_1.jpg,"0.5,0.42",,피코플러스 본체
+toning-pico,2,body,2026-11-28/6W9A4180.jpg,,,보안경(공용)
+toning-pico,3,body,2026-11-28/6W9A4144.jpg,,,원장 상담(블러본)
+toning-aftercare,1,hero,2026-11-28/6W9A3957.jpg,"0.5,0.6",,파우더룸
+toning-aftercare,2,body,2026-11-28/6W9A4221.jpg,,,브러시 도포 관리(블러본)
+toning-aftercare,3,body,2026-11-28/6W9A4219.jpg,,,크라이오(블러본)
+pigment-types,1,hero,2026-11-28/6W9A3991.jpg,,,피부 분석 화면 설명(블러본)
+pigment-types,2,body,2026-11-28/6W9A3968.jpg,,,마크뷰
+pigment-types,3,body,2026-11-28/6W9A4141.jpg,,,원장 상담
+acne-care,1,hero,2026-11-28/6W9A3942.jpg,,,시술실 유리 복도
+acne-care,2,body,2026-11-28/6W9A4209.jpg,,,브러시 도포 관리(블러본)
+acne-care,3,body,2026-11-28/6W9A4219.jpg,,,크라이오(블러본)
+acne-care,4,body,blog-equipment/04_아쿠아필/아쿠아필_01_본체_AQUAPEEL.jpg,,,아쿠아필 본체
+acne-demodex,1,hero,2026-11-28/6W9A4154.jpg,,,원장 상담 거울(블러본)
+acne-demodex,2,body,2026-11-28/6W9A3968.jpg,,,마크뷰
+acne-demodex,3,body,blog-equipment/05_크라이오_더마쿨/크라이오_더마쿨_03_조작패널.jpg,,,크라이오 더마쿨 패널
+pores,1,hero,2026-11-28/6W9A4157.jpg,,,원장 상담 거울(블러본)
+pores,2,body,blog-equipment/02_포텐자/포텐자_01_본체전체.jpg,,,포텐자 본체
+pores,3,body,blog-equipment/02_포텐자/포텐자_05_팁포장_CP25.jpg,,,CP-25 팁
+barrier-signs,1,hero,2026-11-28/6W9A4080.jpg,,,직원 상담 거울
+barrier-signs,2,body,2026-11-28/6W9A4221.jpg,,,관리 침대 도포(블러본)
+barrier-signs,3,body,2026-11-28/6W9A4097.jpg,,,직원 설명
+clinic-vs-esthetic,1,hero,2026-11-28/6W9A4136.jpg,,,원장 상담
+clinic-vs-esthetic,2,body,2026-11-28/6W9A4083.jpg,,,직원+원장 상담
+clinic-vs-esthetic,3,body,2026-11-28/6W9A4209.jpg,,,직원 관리(블러본)
+clinic-vs-esthetic,4,body,2026-11-28/6W9A3943.jpg,,,시술실 유리 복도
+constitution-skin,1,hero,2026-11-28/6W9A4031.jpg,,,원장 정면 설명
+constitution-skin,2,body,2026-11-28/6W9A4137.jpg,,,원장 상담
+constitution-skin,3,body,2026-11-28/6W9A4240.jpg,,,원장 프로필
+why-hanuiwon,1,hero,2026-11-28/6W9A4033.jpg,,,원장 정면 설명
+why-hanuiwon,2,body,2026-11-28/6W9A3947_1.jpg,,,피코플러스
+why-hanuiwon,3,body,2026-11-28/6W9A4221.jpg,,,도포 관리(블러본)
+why-hanuiwon,4,body,2026-11-28/6W9A3956.jpg,,,로비
+first-consult,1,hero,2026-11-28/6W9A4141.jpg,,,원장 상담 거울
+first-consult,2,body,2026-11-28/6W9A3978.jpg,,,접수 키오스크
+first-consult,3,body,2026-11-28/6W9A3936.jpg,,,접수대 문진표
+first-consult,4,body,2026-11-28/6W9A3934.jpg,,,상담실
+jemo-shaving,1,hero,2026-11-28/6W9A4179.jpg,"0.5,0.4",,원장 제모 시술(발행 글 썸네일)
+summer-skin-care,1,hero,2026-11-28/6W9A4094.jpg,,,직원 설명(발행 글 썸네일)

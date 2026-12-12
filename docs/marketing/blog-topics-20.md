@@ -37,3 +37,5 @@
 - 검색량이 "·" 뒤에 없는 키워드(브라질리언제모·민감성피부·리프팅후관리 등)는 이번 키워드 export 에 없던 것이라 네이버 키워드도구에서 한 번 더 확인하면 좋다.
 - 기존 초안 8편 중 pigment-types(5)·why-hanuiwon(14)·pores(18)·first-consult(20)·jemo-between(9에 흡수)·toning-schedule(6에 흡수)·diet-and-skin(13에 흡수)·how-cost-works(보류: 비용 페이지 뒤)로 정리된다.
 - 주차는 주 2편 기준 10주. 주 1편이면 20주.
+- 2026-11-23 1~10번 원문·블로그판 작성 완료(검수 대기). 작성하며 제목 조정: 3번 "턱선 처짐의 이유 — 탄력과 지방, 어디를 먼저 보나", 5번 "기미 주근깨 차이와 잡티, 왜 구분해야 하나"(키워드를 제목 앞 15자 안에). slug: lifting-jawline·lifting-devices·pigment-types·toning-pico·acne-demodex·acne-care·jemo-brazilian·jemo-permanent.
+- 2026-11-23 11~20번도 작성 완료(검수 대기). slug: barrier-signs·clinic-vs-esthetic·constitution-skin·why-hanuiwon·lifting-aftercare·toning-aftercare·jemo-facial·pores·lifting-body·first-consult. 제목 조정: 11 "피부 장벽이 무너진 신호 5가지 — 건조·민감 피부 점검", 13 "홍대 한의원이 보는 체질과 피부 트러블 — …", 17 "…화장이 들뜨는 이유와 시술 전 알아둘 것", 18 "모공이 커 보이는 이유 세 가지와 각각의 대처", 20 "홍대 피부과·한의원 첫 상담에서 묻는 것과 준비할 것". 20편 전부 초안 완료, how-cost-works 만 보류.

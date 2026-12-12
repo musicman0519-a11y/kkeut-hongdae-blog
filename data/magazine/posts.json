@@ -117,6 +117,7 @@
     }
   ],
   "author": "홍대 끗 한의원 원장 강민구",
+  "author_line": "서울 마포구 양화로 162, 4층 · 홍대입구역 도보 3분 · 일요일 진료",
   "posts": [
     {
       "slug": "jemo-shaving",
@@ -130,7 +131,9 @@
       ],
       "date": "2026. 07.",
       "summary": "털의 길이가 짧을 때 시술이 더 효과적인 이유, 인그로운 헤어를 병원에서 정리해야 하는 이유, 시술 후 일주일의 관리법까지.",
-      "featured": 1
+      "featured": 1,
+      "image": "assets/magazine/jemo-shaving/jemo-shaving-01.webp",
+      "image_alt": "홍대 끗 한의원 원장이 레이저 제모 핸드피스로 시술하는 장면"
     },
     {
       "slug": "summer-skin-care",
@@ -140,10 +143,14 @@
         "pigment",
         "dry"
       ],
-      "treatments": [],
+      "treatments": [
+        "all"
+      ],
       "date": "2026. 07.",
       "summary": "자외선이 강한 계절의 시술 후 관리 원칙 — 차단, 보습, 그리고 일주일의 절제에 대하여.",
-      "featured": 2
+      "featured": 2,
+      "image": "assets/magazine/summer-skin-care/summer-skin-care-01.webp",
+      "image_alt": "홍대 끗 한의원 직원이 시술 후 관리 순서를 설명하는 장면"
     }
   ]
 }

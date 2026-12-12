@@ -36,7 +36,9 @@ def load() -> dict:
         for c in p.get("concerns", []):
             assert c in cons, f"{p['slug']}: 모르는 고민 태그 {c}"
         for t in p.get("treatments", []):
-            assert t in trts, f"{p['slug']}: 모르는 시술 {t}"
+            assert t == "all" or t in trts, f"{p['slug']}: 모르는 시술 {t}"
+        if p.get("image"):
+            assert (SITE / p["image"]).exists(), f"{p['slug']}: 썸네일 파일 없음 {p['image']}"
         assert (SITE / f"column-{p['slug']}.html").exists(), f"{p['slug']}: 칼럼 파일 없음"
     d["_cats"], d["_cons"], d["_trts"] = cats, cons, trts
     # 최신 순(날짜 문자열 내림차순, 같으면 JSON 순서)
@@ -64,14 +66,32 @@ def chips(d: dict, p: dict) -> str:
     return f'        <p class="mt-2 flex flex-wrap gap-1.5">{spans}</p>\n'
 
 
-def list_item(d: dict, p: dict) -> str:
+def card_img(p: dict, eager: bool = False) -> str:
+    """목록 카드의 썸네일(16:9, 칸을 꽉 채움). image 가 없으면 빈 회색 칸만 남는다."""
+    img = p.get("image")
+    if not img:
+        return ""
+    m = re.sub(r"\.webp$", "-m.webp", img)
+    load = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<img src="{escape(img)}" srcset="{escape(m)} 800w, {escape(img)} 1600w" '
+            f'sizes="(min-width: 1024px) 320px, (min-width: 640px) 50vw, 100vw" width="1600" height="900" '
+            f'{load} decoding="async" alt="{escape(p.get("image_alt", p["title"]))}" '
+            f'class="w-full h-full object-cover group-hover:scale-105 ease-rt">')
+
+
+def list_item(d: dict, p: dict, eager: bool = False) -> str:
+    """매거진 홈·허브 목록의 카드 1장 — 첫 화면 시술메뉴 카드와 같은 짜임(머리 → 사진 → 설명).
+    머리 색은 site.css .mg-card-head/.mg-card-label(브랜드 색 클래스를 여기서 쓰지 않기 위해)."""
     cat = d["_cats"][p["category"]]
     tags = " ".join(p.get("concerns", []))
     lines = [
-        f'      <li class="py-7" data-tags="{tags}"><a href="column-{p["slug"]}.html" class="group block">',
-        f'        <p class="text-[12px] text-black/55 font-semibold">{escape(cat["name"])}</p>',
-        f'        <h3 class="kr mt-1 text-[20px] font-bold group-hover:underline ease-rt">{escape(p["title"])}</h3>',
-        f'        <p class="kr mt-2 text-[14px] text-black/55 leading-relaxed">{escape(p["summary"])}</p>',
+        f'      <li data-tags="{tags}"><a href="column-{p["slug"]}.html" class="group block" title="{escape(p["title"], quote=True)}">',
+        '        <div class="mg-card-head p-5">',
+        f'          <span class="mg-card-label font-display inline-block text-[11px] tracking-wider px-2 py-[3px] mb-2.5">{escape(cat["en"])}</span>',
+        f'          <h3 class="kr font-bold text-[17px] leading-snug min-h-[2.75em] line-clamp-2">{escape(p["title"])}</h3>',
+        '        </div>',
+        f'        <div class="aspect-video overflow-hidden bg-black/5">{card_img(p, eager)}</div>',
+        f'        <p class="kr mt-3 text-[13.5px] text-black/55 leading-relaxed line-clamp-3">{escape(p["summary"])}</p>',
     ]
     c = chips(d, p)
     if c:
@@ -79,6 +99,11 @@ def list_item(d: dict, p: dict) -> str:
     lines.append(f'        <p class="mt-2 text-[12px] text-black/35">{escape(p["date"])} · {escape(cat["name"])}</p>')
     lines.append("      </a></li>")
     return "\n".join(lines)
+
+
+def card_list(d: dict, posts: list[dict], eager_n: int = 4) -> str:
+    """카드 목록. 첫 줄(데스크톱 4장)만 eager."""
+    return "\n".join(list_item(d, p, i < eager_n) for i, p in enumerate(posts))
 
 
 def frag_tabs(d: dict, current: str = "") -> str:
@@ -94,7 +119,7 @@ def frag_tabs(d: dict, current: str = "") -> str:
 
 
 def frag_list(d: dict) -> str:
-    return "\n".join(list_item(d, p) for p in d["_posts"])
+    return card_list(d, d["_posts"])
 
 
 CHIP_OFF = "rounded-full border border-black/15 px-3 py-1 text-black/60 hover:border-black ease-rt"
@@ -116,7 +141,7 @@ def frag_urls(d: dict) -> str:
 # ---------- 허브 페이지(파일 전체 생성) ----------
 BASE_URL = "https://hongdaekkeutclinic.com"
 EMPTY_NOTE = (
-    '      <li class="py-12 text-center text-[14px] text-black/45 kr">준비 중인 카테고리입니다. '
+    '      <li class="col-span-full py-12 text-center text-[14px] text-black/45 kr">준비 중인 카테고리입니다. '
     '<a href="columns.html" class="underline">전체 글 보기</a></li>'
 )
 
@@ -155,7 +180,7 @@ def hub_html(d: dict, cat: dict, template: str) -> str:
     assert n == 1, "허브 템플릿(columns.html)에서 h1 을 못 찾음"
     t = _sub1(t, r'<p class="kr text-\[13px\] text-black/45 pb-1 text-right">[^<]*</p>',
               f'<p class="kr text-[13px] text-black/45 pb-1 text-right">{escape(cat["desc"])}</p>', "부제")
-    tabs, lst = frag_tabs(d, cat["slug"]), ("\n".join(list_item(d, p) for p in posts) or EMPTY_NOTE)
+    tabs, lst = frag_tabs(d, cat["slug"]), (card_list(d, posts) or EMPTY_NOTE)
     t = _sub1(t, r"<!-- mg:tabs -->\n.*?<!-- /mg:tabs -->", f"<!-- mg:tabs -->\n{tabs}\n<!-- /mg:tabs -->", "mg:tabs")
     t = _sub1(t, r"<!-- mg:list -->\n.*?<!-- /mg:list -->", f"<!-- mg:list -->\n{lst}\n<!-- /mg:list -->", "mg:list")
     return t
@@ -191,6 +216,25 @@ def frag_byline(d: dict, p: dict) -> str:
     return "\n".join(out)
 
 
+def frag_author(d: dict) -> str:
+    """칼럼 하단 "이 글을 쓴 곳" 카드. 사진·위치·병원 소개 링크만(예약 버튼은 바로 위 버튼 묶음에 있음)."""
+    author = d["author"]
+    clinic, _, doctor = author.partition(" 원장 ")
+    name = f"{clinic} · 원장 {doctor}" if doctor else author
+    lines = [
+        '  <aside class="mt-12 flex items-center gap-5 rounded-2xl border border-black/10 p-5">',
+        f'    <img src="assets/magazine/_common/doctor.webp" width="320" height="320" alt="{escape(author)}" class="w-20 h-20 rounded-full object-cover flex-none" loading="lazy">',
+        '    <div class="min-w-0">',
+        '      <p class="text-[12px] tracking-[0.2em] text-black/45">이 글을 쓴 곳</p>',
+        f'      <p class="kr mt-0.5 text-[16px] font-bold">{escape(name)}</p>',
+        f'      <p class="kr mt-1 text-[13.5px] text-black/60 leading-relaxed">{escape(d.get("author_line", ""))}</p>',
+        '      <a href="about.html" class="mt-2 inline-block text-[13px] font-semibold hover:underline ease-rt">병원 소개 →</a>',
+        '    </div>',
+        '  </aside>',
+    ]
+    return "\n".join(lines)
+
+
 def next_posts(d: dict, p: dict, n: int = 3) -> list[dict]:
     """같은 카테고리 → 고민 태그가 겹치는 글 → 그 외 최신 순. 자기 자신 제외."""
     others = [q for q in d["_posts"] if q["slug"] != p["slug"]]
@@ -216,17 +260,41 @@ def frag_next(d: dict, p: dict) -> str:
 
 
 # ---------- 시술 페이지: 관련 칼럼 ----------
-def frag_related(d: dict, file: str, n: int = 3) -> str:
-    qs = [p for p in d["_posts"] if file in p.get("treatments", [])][:n]
+def thumb(p: dict, w: int = 128) -> str:
+    """글의 고정 썸네일(posts.json image, 16:9). 없으면 빈 문자열. 모바일용 -m.webp 를 srcset 으로."""
+    img = p.get("image")
+    if not img:
+        return ""
+    m = re.sub(r"\.webp$", "-m.webp", img)
+    h = round(w * 9 / 16)
+    return (f'<img src="{escape(img)}" srcset="{escape(m)} 800w, {escape(img)} 1600w" sizes="{w}px" width="{w}" height="{h}" '
+            f'loading="lazy" decoding="async" alt="{escape(p.get("image_alt", p["title"]))}" '
+            f'class="w-[{w}px] shrink-0 rounded-md object-cover bg-black/5">')
+
+
+def related_item(d: dict, q: dict) -> str:
+    cat = d["_cats"][q["category"]]
+    t = thumb(q)
+    return (f'      <li class="py-4"><a href="column-{q["slug"]}.html" class="group flex items-center gap-4">{t}'
+            f'<span class="min-w-0"><span class="block text-[12px] text-black/45">{escape(cat["name"])}</span>'
+            f'<span class="kr mt-0.5 block text-[16px] font-bold group-hover:underline">{escape(q["title"])}</span></span></a></li>')
+
+
+def frag_related(d: dict, file: str) -> str:
+    """그 시술에 묶인 글 전부(최신 순) + 시술 묶음이 'all' 인 글(맨 끝). 0편이면 칸 자체를 비운다."""
+    mine = [p for p in d["_posts"] if file in p.get("treatments", [])]
+    common = [p for p in d["_posts"] if "all" in p.get("treatments", []) and p not in mine]
+    qs = mine + common
     if not qs:
         return ""
+    name = d["_trts"][file]["name"]
     return ('<section id="related" class="max-w-[1400px] mx-auto px-4 pb-20">\n'
             '  <div class="max-w-[900px]">\n'
             '    <div class="flex items-end justify-between border-b-2 border-black pb-3">\n'
-            '      <h2 class="text-[22px] font-bold tracking-tight">관련 칼럼</h2>\n'
-            '      <a href="columns.html" class="text-[13px] font-semibold hover:underline pb-1">끗 매거진</a>\n'
+            f'      <h2 class="text-[22px] font-bold tracking-tight">{escape(name)} 매거진</h2>\n'
+            '      <a href="columns.html" class="text-[13px] font-semibold hover:underline pb-1">끗 매거진 전체</a>\n'
             '    </div>\n'
-            '    <ul class="divide-y divide-black/10">\n' + "\n".join(compact_item(d, q) for q in qs) + "\n    </ul>\n  </div>\n</section>")
+            '    <ul class="divide-y divide-black/10">\n' + "\n".join(related_item(d, q) for q in qs) + "\n    </ul>\n  </div>\n</section>")
 
 
 # ---------- index 표지 ----------
@@ -298,7 +366,7 @@ def targets(d: dict) -> dict[Path, dict[str, str]]:
         ROOT / "scripts" / "theme" / "header.html": {"nav": frag_nav(d)},
     }
     for p in d["_posts"]:
-        t[SITE / f"column-{p['slug']}.html"] = {"cat": frag_cat(d, p), "byline": frag_byline(d, p), "next": frag_next(d, p)}
+        t[SITE / f"column-{p['slug']}.html"] = {"cat": frag_cat(d, p), "byline": frag_byline(d, p), "author": frag_author(d), "next": frag_next(d, p)}
     for tr in d["treatments"]:
         t[SITE / tr["file"]] = {"related": frag_related(d, tr["file"])}
     return t

@@ -9,6 +9,7 @@
 | SEO 사이트 (hongdaekkeutclinic.com) | `kkeut_seo_site/` (정적 HTML 21쪽, 배포되는 유일한 폴더), `kkeut_admin.html`(칼럼 발행 어드민, 루트), `scripts/magazine/build.py`(매거진 목록 생성) | `kkeut_seo_site/assets/`, `data/magazine/posts.json`(글 목록 원본) |
 | 의료광고 월간 모니터링(경쟁 의원 27곳) | `scripts/admon/` | `data/admon/`, `captures/<YYYY-MM>/`, 루트의 `의료광고_병원별분석_*.xlsx` |
 | 끗한의원 월간 마케팅 분석표 | `scripts/kkeut/` | `data/kkeut/<월>/`(환자 정보, 공유 금지), 루트의 `끗한의원_마케팅분석표_*.xlsx` |
+| 본사이트 시술 메뉴 동기화(카테고리 15·시술 99) | `scripts/mainsite/` (`pull.py` 수집 → `build.py` 생성) | `data/mainsite/products.json`·`slugs.csv`·`page-map.csv`, `kkeut_seo_site/treatments.html`·`t-*.html`(noindex)·`assets/treatments/` |
 
 명세는 `docs/specs/<기능>.md`, 작업 계획은 `docs/plans/<기능>.md` (/spec → /plan → /build 한 조각씩, 조각마다 보고하고 "계속" 을 기다린다). 루트의 PDF·md 는 의료광고법 자료.
 
@@ -26,9 +27,15 @@
   - `node scripts/theme/shot.js <url> <out.png> [폭=1280] [mobile=0|1] [fullPage=0|1]` — CDP 에뮬레이션 스크린샷 + 가로 넘침 요소 수 + 로드된 글꼴. 모바일은 반드시 이것으로(헤드리스 `--window-size` 는 가짜 넘침).
   - `node scripts/theme/metrics.js <url> [폭=390] [mobile=1]` — 4G·CPU 4배 느리게 해서 LCP·CLS·요청·KB. `npx lighthouse` 는 권한에 막혀 못 쓰므로 이것으로 전후 비교.
 - 어드민 `kkeut_admin.html` 은 칼럼 템플릿(head·헤더·푸터)을 문자열로 품고 있다. `scripts/sync_admin_template.py` 가 buildPage 를 theme 블록과 같게 맞춘다(멱등). 칼럼 본문 스타일 `.post-body` 는 site.css 에 있다.
-- **매거진 구조**: 글 목록의 원본은 `data/magazine/posts.json` 하나(카테고리 5 · 고민 태그 8 · 시술 태그 = 시술 파일명 · 글 목록). `python -X utf8 -I scripts/magazine/build.py` 가 HTML 안의 `<!-- mg:이름 --> … <!-- /mg:이름 -->` 영역만 다시 쓴다(columns.html=매거진 홈, 허브 `magazine-*.html` 5쪽은 columns.html 을 템플릿으로 통째 생성, index 표지, 시술 11쪽 관련 칼럼, 칼럼의 메타·다음 글, sitemap, header.html 드롭다운). `--check` 는 바뀔 파일만 보고. 마커 밖은 손으로, 마커 안은 절대 손으로 고치지 않는다. 생성 마크업에는 브랜드 색 클래스를 쓰지 않는다. 글 0편 카테고리는 자동으로 noindex·숨김. 새 글 절차와 분류 기준은 `docs/magazine-editorial.md`(어드민 → posts.json 에 항목 붙임 → build.py → check_theme baseline).
+- **매거진 구조**: 글 목록의 원본은 `data/magazine/posts.json` 하나(카테고리 5 · 고민 태그 8 · 시술 태그 = 시술 파일명 · 글 목록). `python -X utf8 -I scripts/magazine/build.py` 가 HTML 안의 `<!-- mg:이름 --> … <!-- /mg:이름 -->` 영역만 다시 쓴다(columns.html=매거진 홈, 허브 `magazine-*.html` 5쪽은 columns.html 을 템플릿으로 통째 생성, index 표지, 시술 11쪽 관련 칼럼, 칼럼의 메타·하단 원장 카드(`mg:author`, posts.json `author_line`)·다음 글, sitemap, header.html 드롭다운). 매거진 홈 제목 아래 병원 사진 띠 `#mg-intro` 는 마커 밖(columns.html 손 편집 → 허브 5쪽 자동). `--check` 는 바뀔 파일만 보고. 마커 밖은 손으로, 마커 안은 절대 손으로 고치지 않는다. 생성 마크업에는 브랜드 색 클래스를 쓰지 않는다. 글 0편 카테고리는 자동으로 noindex·숨김. 새 글 절차와 분류 기준은 `docs/magazine-editorial.md`(어드민 → posts.json 에 항목 붙임 → build.py → check_theme baseline).
+- **매거진 사진**: 배정은 `docs/marketing/photo-assign-20.md` + `drafts/photos/assign-20.csv`(글별)·`common.csv`(공통 띠·원장) → `python -X utf8 -I scripts/photo/webp.py <csv> [slug]` 가 `assets/magazine/<slug>/` 에 WebP(대표 16:9+og.jpg, 본문, 모바일)를 만든다. 원본·블러본(`drafts/photos/*/raw|processed/`)은 git 제외, 여성 모델 얼굴·모니터는 `scripts/photo/anonymize.py` 블러본을 자동 선택. 사진 규칙(환자라 쓰지 않기, 전후·후기 금지)은 `docs/marketing/photo-guide.md`.
 - **감수 전 초안**은 `drafts/magazine/`(배포 안 됨): `src/<slug>.md` → `python -X utf8 -I scripts/magazine/new_column.py` → `column-*.html` + `entries.json`. `scripts/magazine/lint.py` 로 의료광고 금지 표현 검사(0건이어야 함). 감수된 글만 `build.py --publish <slug>` 로 사이트에 넣는다(`--unpublish` 로 되돌림). 원장 명의 의료 정보라 감수 전에는 올리지 않는다.
 - 지켜야 할 것: 페이지별 SEO 메타·JSON-LD·본문 문구는 디자인 작업에서 건드리지 않는다. 의료광고 규제상 후기(치료경험담)·전후 사진·"최고" 류 문구를 넣지 않는다. 본사이트(www) 문구·사진을 그대로 복사하지 않는다.
+
+## 본사이트 시술 메뉴 동기화 (scripts/mainsite/)
+- 절차는 `scripts/mainsite/README.md`(매달 `pull.py --check` → 바뀌면 `pull.py` → `build.py` → tailwind_extract → check_theme baseline). 결정 기록은 `docs/specs/treatment-menu-sync.md`.
+- 시술 상세 `t-*.html` 99쪽은 본사이트와 같은 글이라 **noindex**, `treatments.html` 만 색인. 가격은 본사이트 기준이고 페이지에 동기화 날짜가 찍힌다. 담기는 본사이트 상세 URL 로.
+- 마커: 시술 11쪽 `<!-- ts:cards -->`(그 쪽에 매핑된 카테고리 상품 격자, `page-map.csv`), 헤더 "시술 안내" 는 `treatments.html` 링크 하나(2026-12-12 드롭다운 제거). 시술 11쪽은 빵부스러기·h1·한 문장 → `ts:cards` 격자(`#menu`) → 소개 글 `<article>` → 매거진 순(`scripts/mainsite/reorder_pages.py` 로 바꿈, 멱등). 마커 안은 손으로 고치지 않는다. 페이지 뼈대는 `jemo.html` 에서 떼어 쓰므로 테마 변경 뒤에는 `build.py` 재실행.
 
 ## 의료광고 모니터링 (scripts/admon/)
 - 매달 절차는 `scripts/admon/README.md` 순서대로. 추출 JSON 스키마는 `docs/admon-extract-schema.md`.

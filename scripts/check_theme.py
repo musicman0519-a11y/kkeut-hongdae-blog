@@ -71,7 +71,7 @@ def page_info(p: Path) -> dict:
 
 
 def collect() -> dict:
-    pages = {p.name: page_info(p) for p in sorted(SITE.glob("*.html")) if not VERIFY_FILE.match(p.name)}
+    pages = {p.name: page_info(p) for p in sorted(SITE.glob("*.html")) if not VERIFY_FILE.match(p.name) and not p.name.startswith("_preview-")}
     return {
         "pages": pages,
         "sitemap_md5": md5(read(SITE / "sitemap.xml")),

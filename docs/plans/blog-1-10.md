@@ -24,10 +24,10 @@
       파일: docs/specs/magazine-facts.md / 확인: 4축 표 + [검수] 질문 목록 / 의존: 없음
 - [x] 2. **1·2번(제모)**: 원문 2 + 블로그판 2 → `drafts/review/2026-11-xx-jemo.md`
       확인: 원문 1,200~1,800자·H2 3~5·FAQ 3·링크(jemo.html·칼럼 2·예약), lint 0, 키워드 제목·본문 포함; 블로그판 500~800자·소제목 3·해시태그 5 / 의존: 0, 1
-- [ ] 3. **3·4번(리프팅)**: 같은 구성 → `…-lifting.md` / 의존: 0, 1
-- [ ] 4. **5·6번(토닝)**: 5번은 기존 초안 pigment-types 보강, 6번 새로 → `…-toning.md` / 의존: 0, 1
-- [ ] 5. **7·8번(여드름·모공)** → `…-acne.md` / 의존: 0, 1
-- [ ] 6. **9·10번(제모 세부)**: 9번은 기존 jemo-between 흡수 → `…-jemo2.md` / 의존: 0, 1
+- [x] 3. **3·4번(리프팅)**: 같은 구성 → `…-lifting.md` / 의존: 0, 1
+- [x] 4. **5·6번(토닝)**: 5번은 기존 초안 pigment-types 보강, 6번 새로 → `…-toning.md` / 의존: 0, 1
+- [x] 5. **7·8번(여드름·모공)** → `…-acne.md` / 의존: 0, 1
+- [x] 6. **9·10번(제모 세부)**: 9번은 기존 jemo-between 흡수 → `…-jemo2.md` / 의존: 0, 1
 - [ ] 7. 검수 반영 → `build.py --publish` → 네이버 수집 요청·구글 URL 검사 → 블로그판 전달(사용자 게시) → 커밋·푸시 요청. 축마다 반복
       확인: 허브에 글 노출, check_theme 통과 / 의존: 2~6 각각
 
@@ -43,3 +43,6 @@
 - 2026-11-22 0번 완료: new_column.py 에 `keywords`(제목·본문 검사)·`reviewed`(검토 줄 + Article JSON-LD dateModified)·`photos`·FAQ(`**Q.**` 블록 → H3 + FAQPage JSON-LD)·`--blog` 뼈대 출력. 기존 초안 8편 재변환 통과(FAQ 0 — 보강 때 추가). JSON-LD 는 og:image 뒤 twitter:card 줄 다음에 삽입.
 - 2026-11-22 1번 완료: `docs/specs/magazine-facts.md`(공통·제모·리프팅·토닝·여드름·피부관리/한방 표, [검수] 질문 6개).
 - 2026-11-22 2번 완료: 제모 2편 원문(1,780·1,670자, H2 6, FAQ 3, lint 0, 키워드 제목·본문 포함) + 블로그판 2편 + 검수 문서 `drafts/review/2026-11-22-jemo.md`. [검수] 2곳(소요 시간, 쿨링/연고 기준). 발행은 원장 답 뒤.
+- 2026-11-23 제모 2편 원장 검수용 워드 `drafts/review/끗한의원_매거진_제모2편_검수_2026-11-23.docx`(11쪽). 생성기 `scripts/magazine/review_docx.js`.
+- 2026-11-23 3~6번 완료(사용자 요청으로 8편을 한 번에, 축별 검수 문서 대신 묶음 하나): 원문 8편 lifting-jawline·lifting-devices·pigment-types(보강)·toning-pico·acne-demodex·acne-care·jemo-brazilian·jemo-permanent(1,688~1,800자, h2 6, FAQ 3, lint 0, 키워드 제목·본문 포함) + 블로그판 8편(620~730자) + 검수 문서 `drafts/review/2026-11-23-3-10.md` + 워드 `끗한의원_매거진_3-10편_검수_2026-11-23.docx`(38쪽, 설정 `2026-11-23-3-10.json`). review_docx.js 는 JSON 설정 방식으로 바꿈(제모 2편 설정은 `2026-11-23-jemo.json`). [검수] 6곳(리프팅 간격·온다 층·피코 명칭·토닝 간격·모낭충 확인 방식·PTT 간격). jemo-between→9번, toning-schedule→6번에 흡수하고 삭제. 제목 2곳 조정: 3번 "턱선 처짐의 이유 —…", 5번 "기미 주근깨 차이와 잡티, 왜 구분해야 하나"(키워드가 제목 앞에 오도록). 7번(발행)은 원장 답 뒤 축마다.
+

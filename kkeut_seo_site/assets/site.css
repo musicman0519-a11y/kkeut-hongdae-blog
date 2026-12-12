@@ -8,6 +8,9 @@ h1, h2 { font-family: 'Gowun Batang', serif; letter-spacing: -0.01em; }
 .ease-rt { transition: all .4s cubic-bezier(0.16, 1, 0.3, 1); }
 /* 모바일 하단 고정 바(floating.html #quickbar) 높이만큼 본문 끝 여백 */
 @media (max-width: 767px) { body { padding-bottom: 52px; } }
+/* 매거진 목록 카드(scripts/magazine/build.py list_item) — 생성 마크업은 브랜드 색 클래스를 쓰지 않으므로 색만 여기서 */
+.mg-card-head { background: #FDEEF3; color: #181818; }
+.mg-card-label { border: 1px solid #E0507A; color: #E0507A; }
 /* 어드민(kkeut_admin.html)이 발행하는 칼럼 본문 */
 .post-body { word-break: keep-all; font-size: 15.5px; line-height: 1.95; color: rgba(0,0,0,.8); }
 .post-body p { margin: 0 0 1.1em; }
