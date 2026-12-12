@@ -120,6 +120,69 @@
   "author_line": "서울 마포구 양화로 162, 4층 · 홍대입구역 도보 3분 · 일요일 진료",
   "posts": [
     {
+      "slug": "lifting-body",
+      "title": "바디 리프팅(온다 바디), 얼굴과 무엇이 다른가 — 팔·복부",
+      "category": "guide",
+      "concerns": [
+        "elasticity",
+        "diet"
+      ],
+      "treatments": [
+        "lifting.html",
+        "diet.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "온다 바디는 얼굴 온다와 같은 고주파를 몸에 쓰는 시술입니다. 팔·복부처럼 피부와 지방층이 두꺼운 부위에서 열을 어떻게 다르게 넣는지, 체중 감량 뒤 늘어진 피부에 어떤 역할을 하는지, 3회 구성과 간격, 다이어트와 함께 가는 순서를 홍대 끗 한의원 원장이 설명합니다.",
+      "image": "assets/magazine/lifting-body/lifting-body-01.webp",
+      "image_alt": "바디 리프팅(온다 바디), 얼굴과 무엇이 다른가 — 팔·복부"
+    },
+    {
+      "slug": "lifting-aftercare",
+      "title": "리프팅 후 관리 — 붓기·열감이 가라앉는 기간과 피할 것",
+      "category": "care",
+      "concerns": [
+        "elasticity"
+      ],
+      "treatments": [
+        "lifting.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "리프팅은 시술 뒤 관리가 결과를 좌우합니다. 붉어짐·붓기·열감이 보통 언제 가라앉는지, 장비별로 무엇이 다른지, 당일·일주일·한 달 단위로 피할 것과 해도 되는 것, 병원에 연락해야 하는 반응을 홍대 끗 한의원 원장이 정리합니다.",
+      "image": "assets/magazine/lifting-aftercare/lifting-aftercare-01.webp",
+      "image_alt": "리프팅 후 관리 — 붓기·열감이 가라앉는 기간과 피할 것"
+    },
+    {
+      "slug": "lifting-jawline",
+      "title": "턱선 처짐의 이유 — 탄력과 지방, 어디를 먼저 보나",
+      "category": "concern",
+      "concerns": [
+        "elasticity",
+        "contour"
+      ],
+      "treatments": [
+        "lifting.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "거울 속 턱선이 둔해졌다면 원인은 피부 탄력, 피하지방, 근육 세 가지 중 하나이거나 겹쳐 있습니다. 홍대 리프팅 상담에서 원장이 무엇을 먼저 확인하고 어떤 순서로 접근하는지 정리합니다.",
+      "image": "assets/magazine/lifting-jawline/lifting-jawline-01.webp",
+      "image_alt": "턱선 처짐의 이유 — 탄력과 지방, 어디를 먼저 보나"
+    },
+    {
+      "slug": "lifting-devices",
+      "title": "온다·슈링크 유니버스·포텐자, 열을 넣는 깊이가 다르다",
+      "category": "guide",
+      "concerns": [
+        "elasticity"
+      ],
+      "treatments": [
+        "lifting.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "리프팅 장비는 이름이 많지만 원리는 \"어느 깊이에 어떤 열을 넣는가\" 하나로 정리됩니다. 고주파 온다, 초음파 슈링크 유니버스, 미세침 고주파 포텐자가 무엇이 다르고 어떤 고민에 어울리는지 홍대 끗 한의원 원장이 설명합니다.",
+      "image": "assets/magazine/lifting-devices/lifting-devices-01.webp",
+      "image_alt": "온다·슈링크 유니버스·포텐자, 열을 넣는 깊이가 다르다"
+    },
+    {
       "slug": "pores",
       "title": "모공이 커 보이는 이유 세 가지와 각각의 대처",
       "category": "concern",
