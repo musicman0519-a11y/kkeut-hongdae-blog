@@ -2,7 +2,7 @@
 # 실행: python -X utf8 -I scripts/photo/webp.py drafts/photos/assign-20.csv [slug ...]
 #   source 는 drafts/photos/ 기준 상대 경로. <묶음>/<파일> 에 대해 <묶음>/processed/<파일>(블러본)이 있으면 그것을, 없으면 <묶음>/raw/<파일>을 쓴다.
 #   hero  → <slug>-01.webp 16:9 1600×900 (focus "cx,cy" 비율로 크롭 중심) + <slug>-01-m.webp 800×450 + <slug>-01-og.jpg 1200×630
-#   body  → <slug>-NN.webp 4:3 1600×1200(세로 사진도 focus 기준 4:3 크롭) + <slug>-NN-m.webp 800×600
+#   body  → 가로 원본 <slug>-NN.webp 4:3 1600×1200 + -m 800×600 / 세로 원본은 4:5 1200×1500 + -m 600×750(focus 기준 크롭)
 #   band  → 4:3 800×600 + -m 480×360 (매거진 홈 띠, name 열이 있으면 <name>.webp 로 저장) · square → 1:1 320 (원장 프로필)
 #   adjust: bright=1.2 / color=0.9 같은 가벼운 보정(블로그 폰 사진용). EXIF 는 저장 시 넘기지 않아 제거된다.
 import csv, sys, pathlib
@@ -74,10 +74,16 @@ for r in rows:
         og.save(str(base) + "-og.jpg", "JPEG", quality=85, optimize=True)
         k3 = pathlib.Path(str(base) + "-og.jpg").stat().st_size // 1024
         extra = f" og {k3}KB"
-    else:  # body: 본문 폭 가득 들어가므로 4:3 가로로 통일(세로 사진은 focus 기준으로 자름)
-        body = crop_ratio(im, 4, 3, r.get("focus"))
-        k1 = save_webp(fit(body, 1600), base.with_suffix(".webp"))
-        k2 = save_webp(fit(body, 800), pathlib.Path(str(base) + "-m.webp")); extra = ""
+    else:  # body: 가로 원본은 4:3 로, 세로 원본은 4:5 로만 살짝 잘라(얼굴·장비가 잘리지 않게) 본문에서는 폭을 줄여 가운데 둔다(site.css .mg-fig--tall)
+        W, H = im.size
+        if H > W * 1.05:
+            body = crop_ratio(im, 4, 5, r.get("focus"))
+            k1 = save_webp(fit(body, 1500), base.with_suffix(".webp"))
+            k2 = save_webp(fit(body, 750), pathlib.Path(str(base) + "-m.webp")); extra = " 세로 4:5"
+        else:
+            body = crop_ratio(im, 4, 3, r.get("focus"))
+            k1 = save_webp(fit(body, 1600), base.with_suffix(".webp"))
+            k2 = save_webp(fit(body, 800), pathlib.Path(str(base) + "-m.webp")); extra = ""
     flag = " (블러본)" if blurred else ""
     warn = "  ! 250KB 초과" if k1 > 250 else ""
     print(f"{slug}-{nn} {r['role']:4} {k1:4}KB m {k2:3}KB{extra}{flag}{warn}")

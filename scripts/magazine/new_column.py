@@ -83,11 +83,14 @@ def figure_html(src: str, alt: str, caption: str = "", hero: bool = False) -> st
     assert path.exists(), f"사진 없음: {src}"
     w, h = Image.open(path).size
     m = re.sub(r"\.webp$", "-m.webp", src)
-    srcset = f' srcset="{escape(m, quote=True)} 800w, {escape(src, quote=True)} {w}w" sizes="(min-width: 800px) 760px, 100vw"' if (B.SITE / m).exists() and m != src else ""
+    tall = (not hero) and h > w
+    mw = 800 if not tall else 600
+    srcset = f' srcset="{escape(m, quote=True)} {mw}w, {escape(src, quote=True)} {w}w" sizes="{"(min-width: 800px) 560px, 80vw" if tall else "(min-width: 800px) 760px, 100vw"}"' if (B.SITE / m).exists() and m != src else ""
     load = 'fetchpriority="high"' if hero else 'loading="lazy"'
     img = f'<img src="{escape(src, quote=True)}"{srcset} width="{w}" height="{h}" alt="{escape(alt, quote=True)}" {load} decoding="async">'
     cap = f"<figcaption>{inline(caption)}</figcaption>" if caption else ""
-    return f'<figure class="{"mg-hero" if hero else "mg-fig"}">{img}{cap}</figure>'
+    cls = "mg-hero" if hero else ("mg-fig mg-fig--tall" if tall else "mg-fig")
+    return f'<figure class="{cls}">{img}{cap}</figure>'
 
 
 def inline(t: str) -> str:
