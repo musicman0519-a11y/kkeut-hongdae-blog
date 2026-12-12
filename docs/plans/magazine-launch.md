@@ -1,6 +1,6 @@
 # 매거진 20편을 시술 안내 아래에 올리는 통합 계획
 
-작성일: 2026-12-11 · 요청: "홈페이지에 매거진을 넣을 건데 시술 안내 밑에 들어가면 좋겠다. 매거진 파일이 있고 사진도 있다. 계획을 세워 보자" · 상태: **진행 중 — A 완료, 2026-12-12 재계획(칼럼을 블로그 글 모양으로: 글 + 사진 여러 장) → 시범 1편은 `docs/plans/magazine-blog-pilot.md`(제모 전 면도)**
+작성일: 2026-12-11 · 요청: "홈페이지에 매거진을 넣을 건데 시술 안내 밑에 들어가면 좋겠다. 매거진 파일이 있고 사진도 있다. 계획을 세워 보자" · 상태: **완료 — 2026-12-12 23편 전부 블로그형 틀로 발행(`docs/plans/magazine-publish-21.md`)**
 묶는 문서: `docs/plans/publish-1-10.md`(게재 절차) · `docs/specs/magazine-thumbnails.md` + `docs/plans/magazine-thumbnails.md`(시술 페이지 썸네일 카드) · `docs/plans/photo-anonymize.md` 6·7번(사진 넣기·2차 촬영) · `docs/marketing/photo-assign-20.md`(글별 사진 배정)
 
 ## 0. 지금 상태 (2026-12-11 확인)

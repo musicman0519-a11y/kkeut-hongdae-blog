@@ -161,7 +161,7 @@ def render(slug: str, meta: dict, body: str, d: dict, template: str) -> tuple[st
     for c in meta["concerns"]:
         assert c in d["_cons"], f"{slug}: 모르는 고민 태그 {c}"
     for t in meta["treatments"]:
-        assert t in d["_trts"], f"{slug}: 모르는 시술 {t}"
+        assert t == "all" or t in d["_trts"], f"{slug}: 모르는 시술 {t}"
     file = f"column-{slug}.html"
     url = f"{B.BASE_URL}/{file}"
     seotitle = meta.get("seotitle") or f'{meta["title"]} | 홍대 끗 한의원 원장 칼럼'

@@ -27,14 +27,16 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -69,7 +71,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-acne-care-gold-ptt.html",
     "t-acne-marks.html",
     "t-acne-pigment-concern-pico.html",
@@ -90,7 +94,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -122,7 +126,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-dual-laser-flat-wart.html",
     "t-endranheal-eye-custom.html",
     "t-exosome.html",
@@ -149,7 +155,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -166,7 +172,9 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
     "column-summer-skin-care.html",
+    "column-why-hanuiwon.html",
     "columns.html",
     "https://hongdaekkeutclinic.com/antiaging.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
@@ -181,7 +189,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-consult.html",
     "t-forehead-filler-cova.html",
     "t-glabella-filler-cova.html",
@@ -204,7 +214,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -243,7 +253,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "scar-center.html",
     "tel:023248880",
     "treatments.html"
@@ -251,7 +263,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -273,8 +285,8 @@
     "assets/site.css",
     "assets/tailwind.css",
     "column-acne-care.html",
+    "column-barrier-signs.html",
     "column-lifting-jawline.html",
-    "column-pigment-types.html",
     "column-pores.html",
     "columns.html",
     "columns.html#tag=acne",
@@ -289,14 +301,246 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
+    "footer_end": "b57f4bc7ac"
+   },
+   "crlf": false
+  },
+  "column-barrier-signs.html": {
+   "title": "피부 장벽이 무너진 신호 5가지와 건조·민감성 피부 회복 순서 | 홍대 끗 한의원",
+   "description": "피부 장벽은 각질층과 지질이 만드는 보호막입니다. 장벽이 무너졌을 때 나타나는 신호 5가지(따가움·당김·붉어짐·각질·화장 들뜸), 민감성 피부가 집에서 되돌리는 순서, 병원에서 확인할 시점을 홍대 끗 한의원 원장이 정리했습니다. 일요일 진료.",
+   "canonical": "https://hongdaekkeutclinic.com/column-barrier-signs.html",
+   "og_url": "https://hongdaekkeutclinic.com/column-barrier-signs.html",
+   "h1": "피부 장벽이 무너진 신호 5가지 — 건조·민감 피부 점검",
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"피부 장벽이 무너진 신호 5가지 — 건조·민감 피부 점검\", \"description\": \"피부가 갑자기 따갑고 당기고 붉어진다면 장벽이 약해졌다는 신호일 수 있습니다. 피부 장벽이 무엇인지, 무너졌을 때 나타나는 신호 5가지, 집에서 되돌리는 순서와 병원에서 보는 시점을 홍대 끗 한의원 원장이 설명합니다.\", \"mainEntityOfPage\": \"https://hongdaekkeutclinic.com/column-barrier-signs.html\", \"inLanguage\": \"ko\", \"author\": {\"@type\": \"Person\", \"name\": \"강민구 원장\", \"jobTitle\": \"한의사\", \"worksFor\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\"}}, \"reviewedBy\": {\"@type\": \"Person\", \"name\": \"강민구 원장\"}, \"publisher\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\"}, \"dateModified\": \"2026-11-23\"}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"민감성 피부와 장벽 손상은 다른 건가요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"타고난 민감성 피부도 있지만, 상담에서 보는 \\\"갑자기 민감해진\\\" 피부는 대부분 장벽이 손상된 상태입니다. 장벽을 되돌리면 예전처럼 돌아가는 경우가 많습니다.\"}}, {\"@type\": \"Question\", \"name\": \"보습제를 많이 바르면 여드름이 나지 않나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"장벽 성분 위주의 가벼운 보습제는 모공을 막지 않습니다. 오히려 보습이 부족하면 피부가 피지를 더 만들어 트러블이 늘 수 있습니다. 유분이 무거운 크림은 피하시면 됩니다.\"}}, {\"@type\": \"Question\", \"name\": \"장벽이 약할 때 토닝이나 레이저를 받아도 되나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"따가움·붉은 기가 가라앉은 뒤 받는 것이 안전합니다. 받는 중이라면 상담 때 말씀해 주시면 간격과 출력을 조정합니다.\"}}]}"
+   ],
+   "hrefs": [
+    "#",
+    "about.html",
+    "assets/site.css",
+    "assets/tailwind.css",
+    "column-acne-demodex.html",
+    "column-lifting-jawline.html",
+    "column-pores.html",
+    "columns.html",
+    "columns.html#tag=dry",
+    "https://hongdaekkeutclinic.com/column-barrier-signs.html",
+    "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
+    "https://pf.kakao.com/_xgTJnX/chat",
+    "https://www.instagram.com/kkeut_clinic_hongdae",
+    "https://www.kkeutclinic-hongdae.co.kr",
+    "https://www.youtube.com/@kkeutclinic-hongdae",
+    "index.html",
+    "index.html#booking",
+    "index.html#event",
+    "magazine-care.html",
+    "magazine-concern.html",
+    "magazine-first-visit.html",
+    "magazine-guide.html",
+    "magazine-note.html",
+    "skinbooster.html",
+    "skincare.html",
+    "tel:023248880",
+    "treatments.html"
+   ],
+   "old_colors": {},
+   "arbitrary_colors": [],
+   "blocks": {
+    "head_nav": "b4dbc2adbd",
+    "footer_end": "b57f4bc7ac"
+   },
+   "crlf": false
+  },
+  "column-clinic-vs-esthetic.html": {
+   "title": "홍대 피부관리, 에스테틱과 병원 피부관리의 차이와 고르는 기준 | 끗 한의원",
+   "description": "홍대 피부관리를 알아볼 때 에스테틱과 병원 피부관리는 할 수 있는 범위가 다릅니다. 관리와 진료의 경계, 병원에서만 가능한 것, 둘을 나눠 쓰는 법, 시술과 관리를 같은 날 받는 기준을 홍대 끗 한의원 원장이 정리했습니다. 일요일 진료.",
+   "canonical": "https://hongdaekkeutclinic.com/column-clinic-vs-esthetic.html",
+   "og_url": "https://hongdaekkeutclinic.com/column-clinic-vs-esthetic.html",
+   "h1": "홍대 피부관리, 에스테틱과 병원 관리는 무엇이 다른가",
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"홍대 피부관리, 에스테틱과 병원 관리는 무엇이 다른가\", \"description\": \"같은 \\\"피부관리\\\"라는 말을 쓰지만 에스테틱과 병원에서 할 수 있는 일의 범위가 다릅니다. 어디까지가 관리이고 어디부터가 진료인지, 둘을 어떻게 나눠 쓰면 좋은지, 병원 피부관리를 고를 때 확인할 것을 홍대 끗 한의원 원장이 설명합니다.\", \"mainEntityOfPage\": \"https://hongdaekkeutclinic.com/column-clinic-vs-esthetic.html\", \"inLanguage\": \"ko\", \"author\": {\"@type\": \"Person\", \"name\": \"강민구 원장\", \"jobTitle\": \"한의사\", \"worksFor\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\"}}, \"reviewedBy\": {\"@type\": \"Person\", \"name\": \"강민구 원장\"}, \"publisher\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\"}, \"dateModified\": \"2026-11-23\"}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"병원 관리는 얼마나 자주 받나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"피부 상태와 목적에 따라 다릅니다. 트러블 관리는 간격을 짧게, 유지 관리는 넓게 잡는 편이고 상담 때 함께 정합니다.\"}}, {\"@type\": \"Question\", \"name\": \"시술 없이 관리만 받아도 되나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"네. 관리만 받으셔도 되고, 상담에서 시술이 필요하다고 보이면 그때 말씀드립니다. 필요 없는 것을 권하지 않는 것이 원칙입니다.\"}}, {\"@type\": \"Question\", \"name\": \"홈케어 제품도 봐 주시나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"쓰고 계신 제품 이름을 사진으로 찍어 오시면 상담에서 쉬어야 할 것과 계속 써도 되는 것을 나눠 드립니다.\"}}]}"
+   ],
+   "hrefs": [
+    "#",
+    "about.html",
+    "assets/site.css",
+    "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-lifting-aftercare.html",
+    "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "columns.html",
+    "columns.html#tag=acne",
+    "columns.html#tag=dry",
+    "https://hongdaekkeutclinic.com/column-clinic-vs-esthetic.html",
+    "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
+    "https://pf.kakao.com/_xgTJnX/chat",
+    "https://www.instagram.com/kkeut_clinic_hongdae",
+    "https://www.kkeutclinic-hongdae.co.kr",
+    "https://www.youtube.com/@kkeutclinic-hongdae",
+    "index.html",
+    "index.html#booking",
+    "index.html#event",
+    "magazine-care.html",
+    "magazine-concern.html",
+    "magazine-first-visit.html",
+    "magazine-guide.html",
+    "magazine-note.html",
+    "skincare.html",
+    "tel:023248880",
+    "treatments.html"
+   ],
+   "old_colors": {},
+   "arbitrary_colors": [],
+   "blocks": {
+    "head_nav": "b4dbc2adbd",
+    "footer_end": "b57f4bc7ac"
+   },
+   "crlf": false
+  },
+  "column-constitution-skin.html": {
+   "title": "체질과 피부 트러블, 같은 여드름이 사람마다 다른 이유 | 홍대 끗 한의원 원장 노트",
+   "description": "홍대 한의원 원장이 쓰는 체질과 피부 이야기. 열이 많은 편·순환이 더딘 편·소화가 약한 편에서 여드름·홍조·건조가 다르게 나타나는 이유, 체질 여드름이라는 말의 뜻, 문진·진찰이 시술 간격과 출력에 반영되는 방식을 정리했습니다. 일요일 진료.",
+   "canonical": "https://hongdaekkeutclinic.com/column-constitution-skin.html",
+   "og_url": "https://hongdaekkeutclinic.com/column-constitution-skin.html",
+   "h1": "홍대 한의원이 보는 체질과 피부 트러블 — 같은 여드름, 다른 원인",
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"홍대 한의원이 보는 체질과 피부 트러블 — 같은 여드름, 다른 원인\", \"description\": \"같은 자리에 같은 여드름이 나도 사람마다 원인이 다릅니다. 열이 많은 편, 순환이 더딘 편, 소화가 약한 편에서 피부가 어떻게 다르게 반응하는지, 체질을 보는 것이 시술 계획에 어떻게 반영되는지 홍대 끗 한의원 원장이 씁니다.\", \"mainEntityOfPage\": \"https://hongdaekkeutclinic.com/column-constitution-skin.html\", \"inLanguage\": \"ko\", \"author\": {\"@type\": \"Person\", \"name\": \"강민구 원장\", \"jobTitle\": \"한의사\", \"worksFor\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\"}}, \"reviewedBy\": {\"@type\": \"Person\", \"name\": \"강민구 원장\"}, \"publisher\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\"}, \"dateModified\": \"2026-11-23\"}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"체질 검사를 따로 받아야 하나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"문진과 진찰로 파악하고, 필요하면 추가 검사를 안내합니다. 피부 상담을 오시면 같은 자리에서 봅니다.\"}}, {\"@type\": \"Question\", \"name\": \"체질을 바꾸면 여드름이 안 나나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"경향 자체를 바꾸기보다 그 경향이 피부에 미치는 영향을 줄이는 것이 목표입니다. 생활 습관과 시술, 필요하면 몸 관리를 함께 가져가면 재발 간격을 늘릴 수 있습니다.\"}}, {\"@type\": \"Question\", \"name\": \"한약을 꼭 먹어야 하나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"아닙니다. 시술만으로 충분한 고민이면 시술만 합니다. 몸 관리가 도움이 되는 상태일 때만 설명드리고, 결정은 들으신 뒤 하시면 됩니다.\"}}]}"
+   ],
+   "hrefs": [
+    "#",
+    "about.html",
+    "antiaging.html",
+    "assets/site.css",
+    "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-why-hanuiwon.html",
+    "columns.html",
+    "columns.html#tag=acne",
+    "columns.html#tag=dry",
+    "https://hongdaekkeutclinic.com/column-constitution-skin.html",
+    "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
+    "https://pf.kakao.com/_xgTJnX/chat",
+    "https://www.instagram.com/kkeut_clinic_hongdae",
+    "https://www.kkeutclinic-hongdae.co.kr",
+    "https://www.youtube.com/@kkeutclinic-hongdae",
+    "index.html",
+    "index.html#booking",
+    "index.html#event",
+    "magazine-care.html",
+    "magazine-concern.html",
+    "magazine-first-visit.html",
+    "magazine-guide.html",
+    "magazine-note.html",
+    "tel:023248880",
+    "treatments.html"
+   ],
+   "old_colors": {},
+   "arbitrary_colors": [],
+   "blocks": {
+    "head_nav": "b4dbc2adbd",
+    "footer_end": "b57f4bc7ac"
+   },
+   "crlf": false
+  },
+  "column-first-consult.html": {
+   "title": "홍대 피부과·한의원 첫 상담 안내, 묻는 것·준비물·진행 순서 | 끗 한의원",
+   "description": "홍대 피부과나 한의원을 처음 찾을 때 첫 상담이 어떻게 진행되는지, 원장이 묻는 것(고민·시술 이력·약·일정), 준비하면 좋은 것(옅은 화장·화장품 사진), 상담만 받아도 되는지, 일요일 상담까지 홍대 끗 한의원이 정리했습니다. 홍대입구역 도보 3분.",
+   "canonical": "https://hongdaekkeutclinic.com/column-first-consult.html",
+   "og_url": "https://hongdaekkeutclinic.com/column-first-consult.html",
+   "h1": "홍대 피부과·한의원 첫 상담에서 묻는 것과 준비할 것",
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"홍대 피부과·한의원 첫 상담에서 묻는 것과 준비할 것\", \"description\": \"처음 오시면 무엇을 물어보는지, 어떤 순서로 진행되는지, 무엇을 준비해 오면 상담이 빨라지는지 정리했습니다. 받고 싶은 시술을 정해 오지 않으셔도 되고, 상담만 받고 가셔도 됩니다.\", \"mainEntityOfPage\": \"https://hongdaekkeutclinic.com/column-first-consult.html\", \"inLanguage\": \"ko\", \"author\": {\"@type\": \"Person\", \"name\": \"강민구 원장\", \"jobTitle\": \"한의사\", \"worksFor\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\"}}, \"reviewedBy\": {\"@type\": \"Person\", \"name\": \"강민구 원장\"}, \"publisher\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\"}, \"dateModified\": \"2026-11-23\"}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"시술을 안 받아도 되나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"네. 상담만 받고 가셔도 괜찮습니다. 가격과 예상 회차를 미리 설명드리고, 결정은 들으신 뒤 하시면 됩니다.\"}}, {\"@type\": \"Question\", \"name\": \"첫 상담 비용이 있나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"상담 방식과 비용은 예약 때 안내드립니다. 전화나 카카오톡으로 미리 물어보셔도 됩니다.\"}}, {\"@type\": \"Question\", \"name\": \"미성년자도 상담할 수 있나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"보호자 동의가 필요한 경우가 있어 예약 때 나이를 알려 주시면 안내드립니다.\"}}]}"
+   ],
+   "hrefs": [
+    "#",
+    "about.html",
+    "assets/site.css",
+    "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-how-cost-works.html",
+    "columns.html",
+    "https://hongdaekkeutclinic.com/column-first-consult.html",
+    "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
+    "https://pf.kakao.com/_xgTJnX/chat",
+    "https://www.instagram.com/kkeut_clinic_hongdae",
+    "https://www.kkeutclinic-hongdae.co.kr",
+    "https://www.youtube.com/@kkeutclinic-hongdae",
+    "index.html",
+    "index.html#booking",
+    "index.html#event",
+    "magazine-care.html",
+    "magazine-concern.html",
+    "magazine-first-visit.html",
+    "magazine-guide.html",
+    "magazine-note.html",
+    "tel:023248880",
+    "treatments.html"
+   ],
+   "old_colors": {},
+   "arbitrary_colors": [],
+   "blocks": {
+    "head_nav": "b4dbc2adbd",
+    "footer_end": "b57f4bc7ac"
+   },
+   "crlf": false
+  },
+  "column-how-cost-works.html": {
+   "title": "피부 시술 비용이 정해지는 기준, 부위·회수·조건 | 홍대 끗 한의원 원장 칼럼",
+   "description": "금액표를 보기 전에 알아 두면 좋은 구조입니다. 비용이 무엇에 따라 달라지는지, 상담에서 어떻게 설명드리는지 정리했습니다. 홍대 끗 한의원 원장 칼럼. 홍대·합정·신촌 피부 시술, 끗 한의원.",
+   "canonical": "https://hongdaekkeutclinic.com/column-how-cost-works.html",
+   "og_url": "https://hongdaekkeutclinic.com/column-how-cost-works.html",
+   "h1": "시술 비용은 어떻게 정해지나 — 부위·회수·조건",
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"시술 비용은 어떻게 정해지나 — 부위·회수·조건\", \"description\": \"금액표를 보기 전에 알아 두면 좋은 구조입니다. 비용이 무엇에 따라 달라지는지, 상담에서 어떻게 설명드리는지 정리했습니다.\", \"mainEntityOfPage\": \"https://hongdaekkeutclinic.com/column-how-cost-works.html\", \"inLanguage\": \"ko\", \"author\": {\"@type\": \"Person\", \"name\": \"강민구 원장\", \"jobTitle\": \"한의사\", \"worksFor\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\"}}, \"reviewedBy\": {\"@type\": \"Person\", \"name\": \"강민구 원장\"}, \"publisher\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\"}}"
+   ],
+   "hrefs": [
+    "#",
+    "about.html",
+    "assets/site.css",
+    "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-first-consult.html",
+    "columns.html",
+    "https://hongdaekkeutclinic.com/column-how-cost-works.html",
+    "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
+    "https://pf.kakao.com/_xgTJnX/chat",
+    "https://www.instagram.com/kkeut_clinic_hongdae",
+    "https://www.kkeutclinic-hongdae.co.kr",
+    "https://www.youtube.com/@kkeutclinic-hongdae",
+    "index.html",
+    "index.html#booking",
+    "index.html#event",
+    "index.html#menu",
+    "magazine-care.html",
+    "magazine-concern.html",
+    "magazine-first-visit.html",
+    "magazine-guide.html",
+    "magazine-note.html",
+    "tel:023248880",
+    "treatments.html"
+   ],
+   "old_colors": {},
+   "arbitrary_colors": [],
+   "blocks": {
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -333,14 +577,16 @@
     "jemo.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -380,14 +626,16 @@
     "jemo.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -425,14 +673,16 @@
     "jemo.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -471,14 +721,16 @@
     "jemo.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -498,7 +750,7 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
-    "column-acne-demodex.html",
+    "column-barrier-signs.html",
     "column-jemo-interval.html",
     "column-lifting-jawline.html",
     "column-pores.html",
@@ -516,14 +768,16 @@
     "jemo.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -560,14 +814,16 @@
     "jemo.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -587,7 +843,7 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
-    "column-lifting-body.html",
+    "column-clinic-vs-esthetic.html",
     "column-lifting-devices.html",
     "column-summer-skin-care.html",
     "column-toning-aftercare.html",
@@ -605,14 +861,16 @@
     "lifting.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -651,14 +909,16 @@
     "lifting.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -696,14 +956,16 @@
     "lifting.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -724,8 +986,8 @@
     "assets/site.css",
     "assets/tailwind.css",
     "column-acne-demodex.html",
+    "column-barrier-signs.html",
     "column-lifting-devices.html",
-    "column-pigment-types.html",
     "column-pores.html",
     "columns.html",
     "columns.html#tag=contour",
@@ -742,14 +1004,16 @@
     "lifting.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -769,7 +1033,7 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
-    "column-acne-demodex.html",
+    "column-barrier-signs.html",
     "column-lifting-jawline.html",
     "column-pores.html",
     "column-toning-pico.html",
@@ -786,7 +1050,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html",
     "treatments.html"
@@ -794,7 +1060,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -817,8 +1083,8 @@
     "assets/tailwind.css",
     "column-acne-care.html",
     "column-acne-demodex.html",
+    "column-barrier-signs.html",
     "column-lifting-jawline.html",
-    "column-pigment-types.html",
     "columns.html",
     "columns.html#tag=acne",
     "columns.html#tag=elasticity",
@@ -833,7 +1099,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html",
     "tel:023248880",
     "treatments.html"
@@ -841,7 +1109,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -852,14 +1120,16 @@
    "canonical": "https://hongdaekkeutclinic.com/column-summer-skin-care.html",
    "og_url": "https://hongdaekkeutclinic.com/column-summer-skin-care.html",
    "h1": "여름철 시술 후 피부 관리, 이것만 지키세요",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"여름철 시술 후 피부 관리, 이것만 지키세요\", \"description\": \"자외선이 강한 계절의 시술 후 관리 원칙 — 차단, 보습, 그리고 일주일의 절제에 대하여.\", \"mainEntityOfPage\": \"https://hongdaekkeutclinic.com/column-summer-skin-care.html\", \"inLanguage\": \"ko\", \"author\": {\"@type\": \"Person\", \"name\": \"강민구 원장\", \"jobTitle\": \"한의사\", \"worksFor\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\"}}, \"reviewedBy\": {\"@type\": \"Person\", \"name\": \"강민구 원장\"}, \"publisher\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\"}}"
+   ],
    "hrefs": [
     "#",
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-clinic-vs-esthetic.html",
     "column-lifting-aftercare.html",
-    "column-pigment-types.html",
     "column-toning-aftercare.html",
     "columns.html",
     "columns.html#tag=dry",
@@ -873,17 +1143,19 @@
     "index.html",
     "index.html#booking",
     "index.html#event",
+    "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
-    "toning.html",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -903,8 +1175,8 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-clinic-vs-esthetic.html",
     "column-lifting-aftercare.html",
-    "column-pigment-types.html",
     "column-summer-skin-care.html",
     "column-toning-pico.html",
     "columns.html",
@@ -920,7 +1192,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html",
     "treatments.html"
@@ -928,7 +1202,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -965,7 +1239,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html",
     "treatments.html"
@@ -973,7 +1249,53 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
+    "footer_end": "b57f4bc7ac"
+   },
+   "crlf": false
+  },
+  "column-why-hanuiwon.html": {
+   "title": "한의원에서 피부 시술을 하는 이유, 자운고와 레이저를 같이 쓰는 법 | 홍대 끗 한의원 원장 노트",
+   "description": "홍대·마포 한의원에서 레이저 제모·토닝·리프팅을 하는 이유를 원장이 직접 씁니다. 피부를 몸의 일부로 보는 관점, 시술 뒤 자운고 모델링팩으로 진정하는 이유, 시술과 몸 관리를 나누는 기준, 권하지 않는 것까지. 일요일 진료.",
+   "canonical": "https://hongdaekkeutclinic.com/column-why-hanuiwon.html",
+   "og_url": "https://hongdaekkeutclinic.com/column-why-hanuiwon.html",
+   "h1": "홍대 한의원에서 피부 시술을 하는 이유 — 자운고와 레이저를 같이 쓰는 법",
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"홍대 한의원에서 피부 시술을 하는 이유 — 자운고와 레이저를 같이 쓰는 법\", \"description\": \"\\\"한의원에서 레이저를요?\\\"라는 질문을 자주 받습니다. 피부를 몸의 일부로 보는 관점, 레이저와 한방 진정(자운고 모델링팩)을 한자리에서 쓰는 이유, 시술만으로 충분할 때는 시술만 하는 원칙을 홍대 끗 한의원 원장이 직접 씁니다.\", \"mainEntityOfPage\": \"https://hongdaekkeutclinic.com/column-why-hanuiwon.html\", \"inLanguage\": \"ko\", \"author\": {\"@type\": \"Person\", \"name\": \"강민구 원장\", \"jobTitle\": \"한의사\", \"worksFor\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\"}}, \"reviewedBy\": {\"@type\": \"Person\", \"name\": \"강민구 원장\"}, \"publisher\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\"}, \"dateModified\": \"2026-11-23\"}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"한의원 레이저와 피부과 레이저는 다른 장비인가요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"같은 의료용 장비입니다. 다른 점은 장비가 아니라 피부를 몸과 함께 보고 간격·출력·진정을 정하는 방식입니다.\"}}, {\"@type\": \"Question\", \"name\": \"자운고 모델링팩만 따로 받을 수 있나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"시술 뒤 진정 처치로 두는 것이 기본이고, 관리 프로그램의 일부로 받으실 수도 있습니다. 상담에서 피부 상태를 보고 안내합니다.\"}}, {\"@type\": \"Question\", \"name\": \"한약을 권하시나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"필요한 분께만 설명드립니다. 시술만으로 충분하면 시술만 하고, 결정은 설명을 들으신 뒤 하시면 됩니다.\"}}]}"
+   ],
+   "hrefs": [
+    "#",
+    "about.html",
+    "antiaging.html",
+    "assets/site.css",
+    "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-constitution-skin.html",
+    "columns.html",
+    "columns.html#tag=dry",
+    "https://hongdaekkeutclinic.com/column-why-hanuiwon.html",
+    "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
+    "https://pf.kakao.com/_xgTJnX/chat",
+    "https://www.instagram.com/kkeut_clinic_hongdae",
+    "https://www.kkeutclinic-hongdae.co.kr",
+    "https://www.youtube.com/@kkeutclinic-hongdae",
+    "index.html",
+    "index.html#booking",
+    "index.html#event",
+    "magazine-care.html",
+    "magazine-concern.html",
+    "magazine-first-visit.html",
+    "magazine-guide.html",
+    "magazine-note.html",
+    "tel:023248880",
+    "treatments.html"
+   ],
+   "old_colors": {},
+   "arbitrary_colors": [],
+   "blocks": {
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1000,6 +1322,11 @@
     "assets/tailwind.css",
     "column-acne-care.html",
     "column-acne-demodex.html",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-constitution-skin.html",
+    "column-first-consult.html",
+    "column-how-cost-works.html",
     "column-jemo-brazilian.html",
     "column-jemo-facial.html",
     "column-jemo-interval.html",
@@ -1015,6 +1342,7 @@
     "column-summer-skin-care.html",
     "column-toning-aftercare.html",
     "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
     "https://hongdaekkeutclinic.com/columns.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
@@ -1027,14 +1355,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1051,6 +1381,7 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
     "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
@@ -1067,7 +1398,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-body-kkeutda-lifting.html",
     "t-body-shape-care-concern.html",
     "t-body-shrink.html",
@@ -1083,7 +1416,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1115,7 +1448,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-consult.html",
     "t-contour-care-effector.html",
     "t-contour-care-yakchim.html",
@@ -1137,7 +1472,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1161,14 +1496,14 @@
     "assets/home/hero.webp",
     "assets/site.css",
     "assets/tailwind.css",
-    "column-acne-demodex.html",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-constitution-skin.html",
+    "column-first-consult.html",
+    "column-how-cost-works.html",
     "column-jemo-shaving.html",
-    "column-lifting-aftercare.html",
-    "column-lifting-body.html",
-    "column-lifting-devices.html",
-    "column-lifting-jawline.html",
-    "column-pores.html",
     "column-summer-skin-care.html",
+    "column-why-hanuiwon.html",
     "columns.html",
     "columns.html#tag=acne",
     "columns.html#tag=contour",
@@ -1195,7 +1530,9 @@
     "lifting.html",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "scar-center.html",
     "skinbooster.html",
     "skincare.html",
@@ -1206,7 +1543,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1244,7 +1581,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-concern-laser-hair-removal.html",
     "t-fine-hair-laser-hair-removal.html",
     "t-hair-removal-concern.html",
@@ -1257,7 +1596,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1293,7 +1632,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-inmode-lifting.html",
     "t-kkeutda-lifting.html",
     "t-lifting-concern.html",
@@ -1307,7 +1648,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1334,6 +1675,7 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-clinic-vs-esthetic.html",
     "column-lifting-aftercare.html",
     "column-summer-skin-care.html",
     "column-toning-aftercare.html",
@@ -1349,14 +1691,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1384,6 +1728,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "column-acne-demodex.html",
+    "column-barrier-signs.html",
     "column-jemo-permanent.html",
     "column-lifting-jawline.html",
     "column-pigment-types.html",
@@ -1400,14 +1745,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1434,6 +1781,8 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-first-consult.html",
+    "column-how-cost-works.html",
     "columns.html",
     "https://hongdaekkeutclinic.com/magazine-first-visit.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
@@ -1446,14 +1795,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1501,14 +1852,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1535,6 +1888,8 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
+    "column-why-hanuiwon.html",
     "columns.html",
     "https://hongdaekkeutclinic.com/magazine-note.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
@@ -1547,14 +1902,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1587,7 +1944,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-acne-care-gold-ptt.html",
     "t-acne-marks.html",
     "t-acne-pigment-concern-pico.html",
@@ -1608,7 +1967,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1625,6 +1984,7 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
     "https://hongdaekkeutclinic.com/skinbooster.html",
@@ -1640,7 +2000,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-endranheal-eye-custom.html",
     "t-exosome.html",
     "t-hydration-yakchim.html",
@@ -1655,7 +2017,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1672,6 +2034,8 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
     "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
@@ -1688,7 +2052,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-acne-black-peel.html",
     "t-acne-care.html",
     "t-aladdin-peel.html",
@@ -1712,7 +2078,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1744,7 +2110,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -1752,7 +2120,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1785,14 +2153,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1824,7 +2194,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -1832,7 +2204,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1864,14 +2236,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1903,14 +2277,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1943,14 +2319,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -1983,14 +2361,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2022,7 +2402,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -2030,7 +2412,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2063,14 +2445,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2102,14 +2486,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2142,14 +2528,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2182,14 +2570,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2222,14 +2612,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2261,14 +2653,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2300,7 +2694,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -2308,7 +2704,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2342,14 +2738,16 @@
     "jemo.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2382,14 +2780,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2421,14 +2821,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2461,14 +2863,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2501,14 +2905,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2540,7 +2946,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -2548,7 +2956,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2578,7 +2986,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-15"
@@ -2586,7 +2996,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2617,7 +3027,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-11"
@@ -2625,7 +3037,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2657,7 +3069,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -2665,7 +3079,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2697,7 +3111,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -2705,7 +3121,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2736,7 +3152,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-11"
@@ -2744,7 +3162,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2777,14 +3195,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2816,7 +3236,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -2824,7 +3246,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2856,7 +3278,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skinbooster.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -2864,7 +3288,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2896,7 +3320,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skinbooster.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -2904,7 +3330,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2938,14 +3364,16 @@
     "jemo.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -2978,14 +3406,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3017,7 +3447,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -3025,7 +3457,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3058,14 +3490,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3097,7 +3531,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -3105,7 +3541,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3139,14 +3575,16 @@
     "jemo.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3180,14 +3618,16 @@
     "jemo.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3220,14 +3660,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3258,7 +3700,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skinbooster.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -3266,7 +3710,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3299,14 +3743,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3338,14 +3784,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3378,14 +3826,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3418,14 +3868,16 @@
     "lifting.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3457,7 +3909,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -3465,7 +3919,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3497,7 +3951,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skinbooster.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -3505,7 +3961,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3538,14 +3994,16 @@
     "lifting.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3577,7 +4035,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -3585,7 +4045,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3618,14 +4078,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3656,7 +4118,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -3664,7 +4128,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3696,7 +4160,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -3704,7 +4170,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3737,14 +4203,16 @@
     "lifting.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3777,14 +4245,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3817,14 +4287,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3855,7 +4327,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -3863,7 +4337,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3897,14 +4371,16 @@
     "jemo.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3937,14 +4413,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -3976,14 +4454,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4016,14 +4496,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4054,7 +4536,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -4062,7 +4546,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4095,14 +4579,16 @@
     "lifting.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4134,7 +4620,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skinbooster.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -4142,7 +4630,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4174,7 +4662,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -4182,7 +4672,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4214,7 +4704,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -4222,7 +4714,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4254,7 +4746,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -4262,7 +4756,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4293,7 +4787,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-12"
@@ -4301,7 +4797,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4334,14 +4830,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4372,7 +4870,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-12"
@@ -4380,7 +4880,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4412,7 +4912,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -4420,7 +4922,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4452,7 +4954,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -4460,7 +4964,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4490,7 +4994,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-1"
@@ -4498,7 +5004,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4530,7 +5036,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -4538,7 +5046,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4571,14 +5079,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4609,7 +5119,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-1"
@@ -4617,7 +5129,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4649,7 +5161,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -4657,7 +5171,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4689,7 +5203,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -4697,7 +5213,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4730,14 +5246,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4770,14 +5288,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4810,14 +5330,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4848,7 +5370,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-1"
@@ -4856,7 +5380,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4887,7 +5411,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-12"
@@ -4895,7 +5421,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4926,7 +5452,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-12"
@@ -4934,7 +5462,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -4967,14 +5495,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5007,14 +5537,16 @@
     "lifting.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5047,14 +5579,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5086,7 +5620,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skinbooster.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -5094,7 +5630,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5126,7 +5662,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skinbooster.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -5134,7 +5672,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5166,7 +5704,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -5174,7 +5714,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5206,7 +5746,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -5214,7 +5756,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5246,7 +5788,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -5254,7 +5798,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5284,7 +5828,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-1"
@@ -5292,7 +5838,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5325,14 +5871,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5362,7 +5910,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-1"
@@ -5370,7 +5920,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5403,14 +5953,16 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5442,7 +5994,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skincare.html#menu",
     "tel:023248880",
     "treatments.html"
@@ -5450,7 +6004,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5480,7 +6034,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-1"
@@ -5488,7 +6044,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5520,14 +6076,16 @@
     "lifting.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html"
    ],
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5557,7 +6115,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-1"
@@ -5565,7 +6125,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5597,7 +6157,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "toning.html#menu",
     "treatments.html"
@@ -5605,7 +6167,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5635,7 +6197,9 @@
     "index.html#event",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "tel:023248880",
     "treatments.html",
     "treatments.html#c-1"
@@ -5643,7 +6207,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5664,6 +6228,7 @@
     "column-summer-skin-care.html",
     "column-toning-aftercare.html",
     "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
     "https://hongdaekkeutclinic.com/toning.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
@@ -5678,7 +6243,9 @@
     "index.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "t-darkcircle-pico-toning-under-eye.html",
     "t-dual-toning.html",
     "t-genesis-toning.html",
@@ -5699,7 +6266,7 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
@@ -5749,7 +6316,9 @@
     "lifting.html#menu",
     "magazine-care.html",
     "magazine-concern.html",
+    "magazine-first-visit.html",
     "magazine-guide.html",
+    "magazine-note.html",
     "skinbooster.html#menu",
     "skincare.html#menu",
     "t-acne-black-peel.html",
@@ -5858,12 +6427,12 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "9501c548ce",
+    "head_nav": "b4dbc2adbd",
     "footer_end": "b57f4bc7ac"
    },
    "crlf": false
   }
  },
- "sitemap_md5": "21d38ee2b4",
+ "sitemap_md5": "0786d33f48",
  "robots_md5": "3507097af9"
 }

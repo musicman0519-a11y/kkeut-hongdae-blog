@@ -120,6 +120,110 @@
   "author_line": "서울 마포구 양화로 162, 4층 · 홍대입구역 도보 3분 · 일요일 진료",
   "posts": [
     {
+      "slug": "clinic-vs-esthetic",
+      "title": "홍대 피부관리, 에스테틱과 병원 관리는 무엇이 다른가",
+      "category": "care",
+      "concerns": [
+        "dry",
+        "acne"
+      ],
+      "treatments": [
+        "skincare.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "같은 \"피부관리\"라는 말을 쓰지만 에스테틱과 병원에서 할 수 있는 일의 범위가 다릅니다. 어디까지가 관리이고 어디부터가 진료인지, 둘을 어떻게 나눠 쓰면 좋은지, 병원 피부관리를 고를 때 확인할 것을 홍대 끗 한의원 원장이 설명합니다.",
+      "image": "assets/magazine/clinic-vs-esthetic/clinic-vs-esthetic-01.webp",
+      "image_alt": "홍대 피부관리, 에스테틱과 병원 관리는 무엇이 다른가"
+    },
+    {
+      "slug": "barrier-signs",
+      "title": "피부 장벽이 무너진 신호 5가지 — 건조·민감 피부 점검",
+      "category": "concern",
+      "concerns": [
+        "dry"
+      ],
+      "treatments": [
+        "skincare.html",
+        "skinbooster.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "피부가 갑자기 따갑고 당기고 붉어진다면 장벽이 약해졌다는 신호일 수 있습니다. 피부 장벽이 무엇인지, 무너졌을 때 나타나는 신호 5가지, 집에서 되돌리는 순서와 병원에서 보는 시점을 홍대 끗 한의원 원장이 설명합니다.",
+      "image": "assets/magazine/barrier-signs/barrier-signs-01.webp",
+      "image_alt": "피부 장벽이 무너진 신호 5가지 — 건조·민감 피부 점검"
+    },
+    {
+      "slug": "constitution-skin",
+      "title": "홍대 한의원이 보는 체질과 피부 트러블 — 같은 여드름, 다른 원인",
+      "category": "note",
+      "concerns": [
+        "acne",
+        "dry"
+      ],
+      "treatments": [
+        "antiaging.html",
+        "diet.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "같은 자리에 같은 여드름이 나도 사람마다 원인이 다릅니다. 열이 많은 편, 순환이 더딘 편, 소화가 약한 편에서 피부가 어떻게 다르게 반응하는지, 체질을 보는 것이 시술 계획에 어떻게 반영되는지 홍대 끗 한의원 원장이 씁니다.",
+      "image": "assets/magazine/constitution-skin/constitution-skin-01.webp",
+      "image_alt": "홍대 한의원이 보는 체질과 피부 트러블 — 같은 여드름, 다른 원인"
+    },
+    {
+      "slug": "why-hanuiwon",
+      "title": "홍대 한의원에서 피부 시술을 하는 이유 — 자운고와 레이저를 같이 쓰는 법",
+      "category": "note",
+      "concerns": [
+        "dry"
+      ],
+      "treatments": [
+        "antiaging.html",
+        "toning.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "\"한의원에서 레이저를요?\"라는 질문을 자주 받습니다. 피부를 몸의 일부로 보는 관점, 레이저와 한방 진정(자운고 모델링팩)을 한자리에서 쓰는 이유, 시술만으로 충분할 때는 시술만 하는 원칙을 홍대 끗 한의원 원장이 직접 씁니다.",
+      "image": "assets/magazine/why-hanuiwon/why-hanuiwon-01.webp",
+      "image_alt": "홍대 한의원에서 피부 시술을 하는 이유 — 자운고와 레이저를 같이 쓰는 법"
+    },
+    {
+      "slug": "first-consult",
+      "title": "홍대 피부과·한의원 첫 상담에서 묻는 것과 준비할 것",
+      "category": "first-visit",
+      "concerns": [],
+      "treatments": [],
+      "date": "2026. 11.",
+      "summary": "처음 오시면 무엇을 물어보는지, 어떤 순서로 진행되는지, 무엇을 준비해 오면 상담이 빨라지는지 정리했습니다. 받고 싶은 시술을 정해 오지 않으셔도 되고, 상담만 받고 가셔도 됩니다.",
+      "image": "assets/magazine/first-consult/first-consult-01.webp",
+      "image_alt": "홍대 피부과·한의원 첫 상담에서 묻는 것과 준비할 것"
+    },
+    {
+      "slug": "how-cost-works",
+      "title": "시술 비용은 어떻게 정해지나 — 부위·회수·조건",
+      "category": "first-visit",
+      "concerns": [],
+      "treatments": [],
+      "date": "2026. 11.",
+      "summary": "금액표를 보기 전에 알아 두면 좋은 구조입니다. 비용이 무엇에 따라 달라지는지, 상담에서 어떻게 설명드리는지 정리했습니다.",
+      "image": "assets/magazine/how-cost-works/how-cost-works-01.webp",
+      "image_alt": "홍대 끗 한의원 상담실 책상"
+    },
+    {
+      "featured": 2,
+      "slug": "summer-skin-care",
+      "title": "여름철 시술 후 피부 관리, 이것만 지키세요",
+      "category": "care",
+      "concerns": [
+        "pigment",
+        "dry"
+      ],
+      "treatments": [
+        "all"
+      ],
+      "date": "2026. 07.",
+      "summary": "자외선이 강한 계절의 시술 후 관리 원칙 — 차단, 보습, 그리고 일주일의 절제에 대하여.",
+      "image": "assets/magazine/summer-skin-care/summer-skin-care-01.webp",
+      "image_alt": "홍대 끗 한의원 직원이 시술 후 관리 순서를 설명하는 장면"
+    },
+    {
       "slug": "lifting-body",
       "title": "바디 리프팅(온다 바디), 얼굴과 무엇이 다른가 — 팔·복부",
       "category": "guide",
@@ -368,23 +472,6 @@
       "summary": "털의 길이가 짧을 때 시술이 더 효과적인 이유, 인그로운 헤어를 병원에서 정리해야 하는 이유, 시술 후 일주일의 관리법까지.",
       "image": "assets/magazine/jemo-shaving/jemo-shaving-01.webp",
       "image_alt": "홍대 끗 한의원 원장이 레이저 제모 핸드피스로 시술하는 장면"
-    },
-    {
-      "slug": "summer-skin-care",
-      "title": "여름철 시술 후 피부 관리, 이것만 지키세요",
-      "category": "care",
-      "concerns": [
-        "pigment",
-        "dry"
-      ],
-      "treatments": [
-        "all"
-      ],
-      "date": "2026. 07.",
-      "summary": "자외선이 강한 계절의 시술 후 관리 원칙 — 차단, 보습, 그리고 일주일의 절제에 대하여.",
-      "featured": 2,
-      "image": "assets/magazine/summer-skin-care/summer-skin-care-01.webp",
-      "image_alt": "홍대 끗 한의원 직원이 시술 후 관리 순서를 설명하는 장면"
     }
   ]
 }

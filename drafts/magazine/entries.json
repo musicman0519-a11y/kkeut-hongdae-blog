@@ -98,7 +98,9 @@
     "concerns": [],
     "treatments": [],
     "date": "2026. 11.",
-    "summary": "금액표를 보기 전에 알아 두면 좋은 구조입니다. 비용이 무엇에 따라 달라지는지, 상담에서 어떻게 설명드리는지 정리했습니다."
+    "summary": "금액표를 보기 전에 알아 두면 좋은 구조입니다. 비용이 무엇에 따라 달라지는지, 상담에서 어떻게 설명드리는지 정리했습니다.",
+    "image": "assets/magazine/how-cost-works/how-cost-works-01.webp",
+    "image_alt": "홍대 끗 한의원 상담실 책상"
   },
   {
     "slug": "jemo-brazilian",
@@ -286,6 +288,22 @@
     "summary": "피지, 탄력 저하, 염증 흔적 — 모공이 넓어 보이는 원인은 하나가 아닙니다. 모공 관리를 시작하기 전에 내 모공이 어느 유형인지 구분하는 법과, 유형별로 집에서 할 일과 병원에서 하는 일을 홍대 끗 한의원 원장이 나눠 설명합니다.",
     "image": "assets/magazine/pores/pores-01.webp",
     "image_alt": "모공이 커 보이는 이유 세 가지와 각각의 대처"
+  },
+  {
+    "slug": "summer-skin-care",
+    "title": "여름철 시술 후 피부 관리, 이것만 지키세요",
+    "category": "care",
+    "concerns": [
+      "pigment",
+      "dry"
+    ],
+    "treatments": [
+      "all"
+    ],
+    "date": "2026. 07.",
+    "summary": "자외선이 강한 계절의 시술 후 관리 원칙 — 차단, 보습, 그리고 일주일의 절제에 대하여.",
+    "image": "assets/magazine/summer-skin-care/summer-skin-care-01.webp",
+    "image_alt": "홍대 끗 한의원 직원이 시술 후 관리 순서를 설명하는 장면"
   },
   {
     "slug": "toning-aftercare",
