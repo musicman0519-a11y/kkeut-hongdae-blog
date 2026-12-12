@@ -1,11 +1,14 @@
 """첫 화면 배너 사진 넣기 (메인 히어로 / FIND YOUR CARE).
 
-  python -X utf8 -I scripts/theme/banner_photo.py <원본 사진> --slot hero [--focus "65% center"]
+  python -X utf8 -I scripts/theme/banner_photo.py <원본 사진> --slot hero [--focus "65% center"] [--layout overlay|split]
   python -X utf8 -I scripts/theme/banner_photo.py <원본 사진> --slot find [--focus "center 30%"]
 
 하는 일: 리사이즈(확대 없음) → WebP(+모바일용 작은 판) + JPG 폴백을 assets/home/ 에 저장(크기 상한에 맞춰 품질 조절)
        → index.html 의 해당 자리를 <picture data-slot="…"> 로 바꾼다(이미 바꿨으면 그 블록을 다시 쓴다 — 멱등).
        히어로는 preload 링크도 함께 갱신한다. 마크업은 #hero·#find 의 그림 한 곳씩만 건드린다.
+       --layout split (2026-12-12): 히어로를 왼쪽 글(46%, pinksoft) / 오른쪽 사진(54%) 분할 구조로 바꾼다. 사진 위에 글을 얹지 않고,
+       모바일은 글 → 4:3 사진 순. 덮개 구조(--layout overlay, 기본)에서 처음 바꿀 때만 섹션 뼈대를 고치고, 이미 분할이면 그림만 다시 쓴다.
+       분할의 왼쪽 여백·사진 가장자리 녹임은 site.css 의 #hero .hero-text / .hero-photo 규칙.
 """
 from __future__ import annotations
 
@@ -100,6 +103,40 @@ def replace_slot(html: str, slot: str, markup: str, legacy_src: str) -> str:
     return legacy.sub(lambda m: markup, html, count=1)
 
 
+HERO_SPLIT_RE = re.compile(
+    r'<section id="hero"[^>]*>\n'
+    r'  <picture data-slot="hero">.*?</picture>\n'
+    r'  <div class="absolute inset-0 [^"]*"></div>\n'
+    r'  <div class="relative max-w-\[1400px\] mx-auto px-4 sm:px-6 lg:px-10 [^"]*">\n'
+    r'(?P<text>    <div class="max-w-\[580px\]">.*?\n    </div>\n)'
+    r'  </div>\n'
+    r'</section>\n',
+    re.S,
+)
+
+
+def to_split(html: str, picture: str, focus: str) -> str:
+    """덮개 구조의 #hero 를 분할 구조로 바꾼다. 이미 분할(hero-photo)이면 그대로 둔다. 글 블록은 바이트 그대로 옮긴다."""
+    if 'class="hero-photo' in html:
+        return html
+    m = HERO_SPLIT_RE.search(html)
+    assert m, "index.html 의 #hero 가 덮개 구조(그림 + 덮개 + 글 컨테이너)가 아니라 분할로 바꿀 수 없음"
+    text = m.group("text")
+    section = (
+        '<section id="hero" class="relative overflow-hidden bg-pinksoft">\n'
+        '  <div class="flex flex-col md:flex-row md:min-h-[620px]">\n'
+        '    <div class="hero-text md:w-[46%] flex items-center px-4 sm:px-6 lg:px-10 py-12 md:py-16">\n'
+        f'{text}'
+        '    </div>\n'
+        '    <div class="hero-photo relative md:w-[54%] aspect-[4/3] md:aspect-auto overflow-hidden">\n'
+        f'      {picture}\n'
+        '    </div>\n'
+        '  </div>\n'
+        '</section>\n'
+    )
+    return html[: m.start()] + section + html[m.end():]
+
+
 def replace_preload(html: str, files: dict) -> str:
     links = (
         f'<link rel="preload" as="image" href="assets/home/{files["mobile"][0]}" media="(max-width: 767px)" fetchpriority="high">\n'
@@ -116,12 +153,17 @@ def main() -> int:
     ap.add_argument("--slot", choices=SLOTS, required=True)
     ap.add_argument("--focus", default=None, help='object-position, 예: "65%% center"')
     ap.add_argument("--alt", default="끗 한의원 원장")
+    ap.add_argument("--layout", choices=("overlay", "split"), default="overlay", help="hero 전용: overlay=사진 위 글(기본), split=좌우 분할")
     a = ap.parse_args()
     files = save_variants(Path(a.src), a.slot)
     raw = INDEX.read_bytes()
     html = raw.decode("utf-8")
     if a.slot == "hero":
-        html = replace_slot(html, "hero", hero_markup(files, a.focus or "70% center"), "kkeut-left.jpg")
+        focus = a.focus or ("50% 30%" if a.layout == "split" else "70% center")
+        markup = hero_markup(files, focus)
+        if a.layout == "split":
+            html = to_split(html, markup, focus)
+        html = replace_slot(html, "hero", markup, "kkeut-left.jpg")
         html = replace_preload(html, files)
     else:
         html = replace_slot(html, "find", find_markup(files, a.focus or "center 30%", a.alt), "kkeut-right.jpg")

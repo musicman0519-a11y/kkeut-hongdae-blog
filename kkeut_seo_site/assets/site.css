@@ -33,3 +33,8 @@ h1, h2 { font-family: 'Gowun Batang', serif; letter-spacing: -0.01em; }
 .mg-hero { margin-top: 1.5rem; }
 .mg-hero img, .mg-fig img { display: block; width: 100%; height: auto; border-radius: 10px; background: rgba(0,0,0,.04); }
 .mg-fig figcaption { margin-top: .55em; font-size: 13px; line-height: 1.5; color: rgba(0,0,0,.45); text-align: center; word-break: keep-all; }
+/* 첫 화면 분할 배너(index.html #hero, scripts/theme/banner_photo.py --layout split): 왼쪽 글 칸은 1400px 컨테이너의 왼쪽 여백에 맞추고, 사진 왼쪽 가장자리를 pinksoft 로 살짝 녹인다 */
+@media (min-width: 768px) {
+  #hero .hero-text { padding-left: max(2.5rem, calc((100vw - 1400px) / 2 + 2.5rem)); }
+  #hero .hero-photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to right, rgba(253,238,243,.9), rgba(253,238,243,0) 18%); }
+}
