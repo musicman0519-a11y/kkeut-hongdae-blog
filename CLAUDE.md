@@ -9,6 +9,7 @@
 | SEO 사이트 (hongdaekkeutclinic.com) | `kkeut_seo_site/` (정적 HTML 21쪽, 배포되는 유일한 폴더), `kkeut_admin.html`(칼럼 발행 어드민, 루트), `scripts/magazine/build.py`(매거진 목록 생성) | `kkeut_seo_site/assets/`, `data/magazine/posts.json`(글 목록 원본) |
 | 의료광고 월간 모니터링(경쟁 의원 27곳) | `scripts/admon/` | `data/admon/`, `captures/<YYYY-MM>/`, 루트의 `의료광고_병원별분석_*.xlsx` |
 | 끗한의원 월간 마케팅 분석표 | `scripts/kkeut/` | `data/kkeut/<월>/`(환자 정보, 공유 금지), 루트의 `끗한의원_마케팅분석표_*.xlsx` |
+| 피부 진료 Q&A (AEO) | `scripts/faq/` (`extract.py` 원고 1회 추출 → `build.py` 생성) | `aeo/`(외부 작성 원고·리서치), `data/faq/faq.json`(게시 여부·채운 문장), `kkeut_seo_site/faq.html`, 원장 확인 목록 `docs/marketing/faq-clinic-inputs.md` |
 | 본사이트 시술 메뉴 동기화(카테고리 15·시술 99) | `scripts/mainsite/` (`pull.py` 수집 → `build.py` 생성) | `data/mainsite/products.json`·`slugs.csv`·`page-map.csv`, `kkeut_seo_site/treatments.html`·`t-*.html`(noindex)·`assets/treatments/` |
 
 명세는 `docs/specs/<기능>.md`, 작업 계획은 `docs/plans/<기능>.md` (/spec → /plan → /build 한 조각씩, 조각마다 보고하고 "계속" 을 기다린다). 루트의 PDF·md 는 의료광고법 자료.
@@ -36,6 +37,11 @@
 - 절차는 `scripts/mainsite/README.md`(매달 `pull.py --check` → 바뀌면 `pull.py` → `build.py` → tailwind_extract → check_theme baseline). 결정 기록은 `docs/specs/treatment-menu-sync.md`.
 - 시술 상세 `t-*.html` 99쪽은 본사이트와 같은 글이라 **noindex**, `treatments.html` 만 색인. 가격은 본사이트 기준이고 페이지에 동기화 날짜가 찍힌다. 담기는 본사이트 상세 URL 로.
 - 마커: 시술 11쪽 `<!-- ts:cards -->`(그 쪽에 매핑된 카테고리 상품 격자, `page-map.csv`), 헤더 "시술 안내" 는 `treatments.html` 링크 하나(2026-12-12 드롭다운 제거). 시술 11쪽은 빵부스러기·h1·한 문장 → `ts:cards` 격자(`#menu`) → 소개 글 `<article>` → 매거진 순(`scripts/mainsite/reorder_pages.py` 로 바꿈, 멱등). 마커 안은 손으로 고치지 않는다. 페이지 뼈대는 `jemo.html` 에서 떼어 쓰므로 테마 변경 뒤에는 `build.py` 재실행.
+
+## 피부 Q&A (scripts/faq/)
+- `faq.html` 하나에 문항을 접힘(`<details>`)으로 싣고 FAQPage JSON-LD 를 함께 만든다. 원본은 `data/faq/faq.json`, 생성은 `python -X utf8 -I scripts/faq/build.py`(내용이 같으면 검토일 유지). 뼈대는 `scripts/mainsite/build.py` 의 skeleton() 이라 테마 블록을 바꾼 뒤에는 이것도 다시 돌린다.
+- 2026-12-12 1차 20문항 게시. 아토피·지루성·두드러기·건선 10문항은 홍대점 진료 여부를 원장이 확인할 때까지 `publish: false`. 〔원내 입력〕 은 본문에 넣지 않고 원장 답을 `fill` 에 문장으로 넣는다. 검수 한의사 이름(`reviewed_by`)은 원장 검수 뒤에만.
+- 원고 문장·수치는 그대로 둔다. 바꾸는 것은 디자인·링크뿐. 다른 병원 링크 금지(공공기관·대학병원만).
 
 ## 의료광고 모니터링 (scripts/admon/)
 - 매달 절차는 `scripts/admon/README.md` 순서대로. 추출 JSON 스키마는 `docs/admon-extract-schema.md`.
