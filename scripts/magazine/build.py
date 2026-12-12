@@ -250,6 +250,31 @@ def compact_item(d: dict, q: dict) -> str:
             f'<p class="kr mt-0.5 text-[16px] font-bold group-hover:underline">{escape(q["title"])}</p></a></li>')
 
 
+FACILITY = [  # 칼럼 하단 공통 "병원 둘러보기" 사진 4장(assets/magazine/_common/<이름>.webp, 4:3). 전경·간판은 2차 촬영 뒤 교체
+    ("lobby", "홍대 끗 한의원 로비"),
+    ("space-1", "시술실로 이어지는 복도"),
+    ("consult", "원장이 직접 상담하는 상담실"),
+    ("reception", "접수 키오스크"),
+]
+
+
+def frag_facility(d: dict) -> str:
+    """칼럼 하단 공통 블록: 병원 사진 4장 + 한 줄 + 병원 소개 링크. 사진 파일이 없는 항목은 건너뛴다."""
+    cells = []
+    for name, alt in FACILITY:
+        rel = f"assets/magazine/_common/{name}.webp"
+        if not (SITE / rel).exists():
+            continue
+        cells.append(f'      <img src="{rel}" srcset="assets/magazine/_common/{name}-m.webp 480w, {rel} 800w" sizes="(min-width: 800px) 180px, 45vw" width="800" height="600" alt="{escape(alt, quote=True)}" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover rounded-md bg-black/5">')
+    if not cells:
+        return ""
+    return ('  <section class="mt-14 pt-8 border-t border-black/10" aria-label="병원 둘러보기">\n'
+            '    <h2 class="kr text-[15px] font-bold">홍대 끗 한의원 둘러보기</h2>\n'
+            '    <div class="mt-4 grid grid-cols-2 md:grid-cols-4 gap-2">\n' + "\n".join(cells) + "\n    </div>\n"
+            '    <p class="mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-[13px] text-black/55"><span class="kr">홍대입구역 도보 3분 · 일요일 진료 · 원장이 직접 상담하고 씁니다</span><a href="about.html" class="font-semibold text-ink hover:underline">병원 소개 →</a></p>\n'
+            '  </section>')
+
+
 def frag_next(d: dict, p: dict) -> str:
     qs = next_posts(d, p)
     if not qs:
@@ -366,7 +391,7 @@ def targets(d: dict) -> dict[Path, dict[str, str]]:
         ROOT / "scripts" / "theme" / "header.html": {"nav": frag_nav(d)},
     }
     for p in d["_posts"]:
-        t[SITE / f"column-{p['slug']}.html"] = {"cat": frag_cat(d, p), "byline": frag_byline(d, p), "author": frag_author(d), "next": frag_next(d, p)}
+        t[SITE / f"column-{p['slug']}.html"] = {"cat": frag_cat(d, p), "byline": frag_byline(d, p), "facility": frag_facility(d), "author": frag_author(d), "next": frag_next(d, p)}
     for tr in d["treatments"]:
         t[SITE / tr["file"]] = {"related": frag_related(d, tr["file"])}
     return t
@@ -383,6 +408,8 @@ def apply(path: Path, frags: dict[str, str], write: bool) -> tuple[bool, list[st
     crlf = b"\r\n" in raw
     text = raw.decode("utf-8").replace("\r\n", "\n")
     errors = []
+    if "facility" in frags and MARK.format(name="facility") not in text and MARK.format(name="author") in text:
+        text = text.replace(MARK.format(name="author"), MARK.format(name="facility") + "\n" + ENDMARK.format(name="facility") + "\n" + MARK.format(name="author"), 1)
     for name, frag in frags.items():
         a, b = MARK.format(name=name), ENDMARK.format(name=name)
         pat = re.compile(re.escape(a) + r"\n(?:.*?\n)?[ \t]*" + re.escape(b), re.S)
@@ -415,6 +442,8 @@ def publish(slug: str, on: bool) -> None:
         entry = next((e for e in entries if e["slug"] == slug), None)
         assert src.exists() and entry, f"초안 없음: {slug} (new_column.py 를 먼저)"
         target.write_bytes(src.read_bytes())
+        prev = next((p for p in data["posts"] if p["slug"] == slug), {})
+        entry = {**{k: v for k, v in prev.items() if k not in entry}, **entry}  # featured 같은 손으로 넣은 값은 유지
         posts.insert(0, entry)
         print(f"publish: {target.name} 복사, posts.json 맨 위에 추가")
     else:

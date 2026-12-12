@@ -27,3 +27,9 @@ h1, h2 { font-family: 'Gowun Batang', serif; letter-spacing: -0.01em; }
 .post-body th, .post-body td { border: 1px solid rgba(0,0,0,.12); padding: 9px 12px; }
 .post-body a { color: #E0507A; text-decoration: underline; }
 .post-body strong { font-weight: 700; }
+
+/* 매거진 칼럼 사진(블로그형): 대표 .mg-hero, 본문 .mg-fig + 캡션 */
+.mg-hero, .mg-fig { margin: 0; }
+.mg-hero { margin-top: 1.5rem; }
+.mg-hero img, .mg-fig img { display: block; width: 100%; height: auto; border-radius: 10px; background: rgba(0,0,0,.04); }
+.mg-fig figcaption { margin-top: .55em; font-size: 13px; line-height: 1.5; color: rgba(0,0,0,.45); text-align: center; word-break: keep-all; }

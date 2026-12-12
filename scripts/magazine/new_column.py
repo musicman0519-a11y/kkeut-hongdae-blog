@@ -18,8 +18,10 @@
   reviewed: 2026-11-22                       (검토일 → 본문 첫 줄 "검토 … 원장 · 최종 검토일", Article JSON-LD dateModified)
   photos: jemo-device-01, common-07          (필요한 사진 번호 — 검수 문서·블로그판에 전달, 페이지에는 안 들어감)
   ---
+  image_alt: 대표 사진 alt                   (대표 사진 assets/magazine/<slug>/<slug>-01.webp 가 있으면 날짜 줄 아래 <figure class="mg-hero">, og:image 는 -01-og.jpg)
   ## 소제목(질문형)
   문단. 빈 줄로 구분. [글](링크) 와 **굵게** 만 지원.
+  ![alt](assets/magazine/<slug>/<slug>-02.webp "캡션 한 줄")   ← 한 줄짜리 블록 → <figure class="mg-fig"> (파일 크기를 읽어 width/height, -m.webp 가 있으면 srcset)
   ## 자주 묻는 질문
   **Q. 질문?**
   답 문단.                     ← Q/A 쌍은 FAQPage JSON-LD 로도 들어간다(본문과 같은 문장)
@@ -71,6 +73,23 @@ def image_entry(slug: str, meta: dict) -> dict:
     return {"image": rel, "image_alt": meta.get("image_alt") or meta["title"]}
 
 
+IMG_LINE = re.compile(r'^!\[(?P<alt>[^\]]*)\]\((?P<src>\S+?)(?:\s+"(?P<cap>[^"]*)")?\)$')
+
+
+def figure_html(src: str, alt: str, caption: str = "", hero: bool = False) -> str:
+    """사진 한 장 → <figure>. 파일 크기를 읽어 width/height 를 넣고(CLS 0), <이름>-m.webp 가 있으면 srcset 으로 모바일 전환."""
+    from PIL import Image
+    path = B.SITE / src
+    assert path.exists(), f"사진 없음: {src}"
+    w, h = Image.open(path).size
+    m = re.sub(r"\.webp$", "-m.webp", src)
+    srcset = f' srcset="{escape(m, quote=True)} 800w, {escape(src, quote=True)} {w}w" sizes="(min-width: 800px) 760px, 100vw"' if (B.SITE / m).exists() and m != src else ""
+    load = 'fetchpriority="high"' if hero else 'loading="lazy"'
+    img = f'<img src="{escape(src, quote=True)}"{srcset} width="{w}" height="{h}" alt="{escape(alt, quote=True)}" {load} decoding="async">'
+    cap = f"<figcaption>{inline(caption)}</figcaption>" if caption else ""
+    return f'<figure class="{"mg-hero" if hero else "mg-fig"}">{img}{cap}</figure>'
+
+
 def inline(t: str) -> str:
     t = escape(t, quote=False)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
@@ -89,6 +108,11 @@ def body_and_faq(body: str) -> tuple[str, list[tuple[str, str]]]:
             out.append(f'<h2 class="kr text-[21px] font-bold !mt-10">{inline(block[3:])}</h2>')
         elif block.startswith("### "):
             out.append(f'<h3 class="kr text-[17px] font-bold !mt-7">{inline(block[4:])}</h3>')
+        elif IMG_LINE.match(block):
+            m = IMG_LINE.match(block)
+            if not m.group("cap"):
+                print(f"  경고: 캡션 없는 사진 {m.group('src')}")
+            out.append(figure_html(m.group("src"), m.group("alt"), m.group("cap") or ""))
         elif block.startswith("- "):
             items = "".join(f"<li>{inline(ln[2:].strip())}</li>" for ln in block.splitlines() if ln.startswith("- "))
             out.append(f'<ul class="list-disc pl-5 space-y-1.5">{items}</ul>')
@@ -162,6 +186,18 @@ def render(slug: str, meta: dict, body: str, d: dict, template: str) -> tuple[st
     t = _sub1(t, r"<!-- mg:cat -->\n.*?<!-- /mg:cat -->", f"<!-- mg:cat -->\n{B.frag_cat(d, post)}\n<!-- /mg:cat -->", "mg:cat")
     t = _sub1(t, r"<h1([^>]*)>.*?</h1>", lambda m: f'<h1{m.group(1)}>{escape(meta["title"])}</h1>', "h1")
     t = _sub1(t, r"<!-- mg:byline -->\n.*?<!-- /mg:byline -->", f"<!-- mg:byline -->\n{B.frag_byline(d, post)}\n<!-- /mg:byline -->", "mg:byline")
+    # 대표 사진: 구분선 아래 <!-- mg:hero --> 영역(없으면 만든다). 파일이 없으면 빈 영역.
+    img = image_entry(slug, meta)
+    hero = figure_html(img["image"], img["image_alt"], hero=True) if img else ""
+    if "<!-- mg:hero -->" not in t:
+        t = _sub1(t, r'(<div class="w-12 h-\[3px\] bg-rose mt-5"></div>\n)', lambda m: m.group(1) + "<!-- mg:hero -->\n<!-- /mg:hero -->\n", "구분선(mg:hero 삽입점)")
+    t = _sub1(t, r"<!-- mg:hero -->\n.*?<!-- /mg:hero -->", f"<!-- mg:hero -->\n{hero}\n<!-- /mg:hero -->" if hero else "<!-- mg:hero -->\n<!-- /mg:hero -->", "mg:hero")
+    og = f"assets/magazine/{slug}/{slug}-01-og.jpg"
+    if (B.SITE / og).exists():
+        t = _sub1(t, r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{B.BASE_URL}/{og}">', "og:image")
+    if "<!-- mg:facility -->" not in t:
+        t = _sub1(t, r"(<!-- mg:author -->)", lambda m: "<!-- mg:facility -->\n<!-- /mg:facility -->\n" + m.group(1), "mg:author(mg:facility 삽입점)")
+    t = _sub1(t, r"<!-- mg:facility -->\n.*?<!-- /mg:facility -->", f"<!-- mg:facility -->\n{B.frag_facility(d)}\n<!-- /mg:facility -->", "mg:facility")
     t = _sub1(t, r'(<div class="kr mt-9 space-y-5 text-\[15\.5px\] leading-\[1\.95\] text-black/80">).*?(</div>\n  <div class="mt-12 flex flex-wrap gap-3">)',
               lambda m: m.group(1) + "\n" + html_body + "\n  " + m.group(2), "본문")
     t = _sub1(t, r'<a href="[^"]*" class="rounded-xl bg-(?:ink|\[#1a1a1a\])[^>]*>[^<]*</a>',

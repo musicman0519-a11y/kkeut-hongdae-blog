@@ -120,6 +120,7 @@
   "author_line": "서울 마포구 양화로 162, 4층 · 홍대입구역 도보 3분 · 일요일 진료",
   "posts": [
     {
+      "featured": 1,
       "slug": "jemo-shaving",
       "title": "제모 전 면도, 왜 꼭 해야 할까?",
       "category": "guide",
@@ -131,7 +132,6 @@
       ],
       "date": "2026. 07.",
       "summary": "털의 길이가 짧을 때 시술이 더 효과적인 이유, 인그로운 헤어를 병원에서 정리해야 하는 이유, 시술 후 일주일의 관리법까지.",
-      "featured": 1,
       "image": "assets/magazine/jemo-shaving/jemo-shaving-01.webp",
       "image_alt": "홍대 끗 한의원 원장이 레이저 제모 핸드피스로 시술하는 장면"
     },

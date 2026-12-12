@@ -208,7 +208,10 @@
    "canonical": "https://hongdaekkeutclinic.com/column-jemo-shaving.html",
    "og_url": "https://hongdaekkeutclinic.com/column-jemo-shaving.html",
    "h1": "제모 전 면도, 왜 꼭 해야 할까?",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"제모 전 면도, 왜 꼭 해야 할까?\", \"description\": \"털의 길이가 짧을 때 시술이 더 효과적인 이유, 인그로운 헤어를 병원에서 정리해야 하는 이유, 시술 후 일주일의 관리법까지.\", \"mainEntityOfPage\": \"https://hongdaekkeutclinic.com/column-jemo-shaving.html\", \"inLanguage\": \"ko\", \"author\": {\"@type\": \"Person\", \"name\": \"강민구 원장\", \"jobTitle\": \"한의사\", \"worksFor\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\"}}, \"reviewedBy\": {\"@type\": \"Person\", \"name\": \"강민구 원장\"}, \"publisher\": {\"@type\": \"MedicalClinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\"}}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"면도는 시술 당일에 해도 되나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"네. 털이 짧을수록 레이저가 모낭에 잘 닿으므로, 특히 수염이 빨리 자라는 남성분은 시술 직전 면도가 가장 좋습니다.\"}}, {\"@type\": \"Question\", \"name\": \"인그로운 헤어는 집에서 뽑고 가면 되나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"아닙니다. 피부 속 털에 열이 집중되면 모낭염이나 색소침착 위험이 커지므로, 시술 전에 병원에서 위생적인 방법으로 정리합니다.\"}}, {\"@type\": \"Question\", \"name\": \"시술 직후 붉어지고 열감이 있는데 괜찮은가요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"붉어짐·열감·약간의 통증이 2~3시간 가량 나타나는 것은 자연스러운 반응입니다. 시술 후 일주일은 음주·흡연·사우나·과격한 운동을 피해 주세요.\"}}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",

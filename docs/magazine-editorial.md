@@ -69,3 +69,9 @@
    - 칼럼 템플릿에는 `mg:cat`·`mg:byline`·`mg:author`(하단 "이 글을 쓴 곳" 원장 카드, 2026-12-08 추가)·`mg:next` 네 자리가 있어야 한다. 어드민·`new_column.py` 가 만드는 파일에는 이미 들어 있다. 카드 문구는 posts.json 의 `author`·`author_line`.
    - 매거진 홈 제목 아래 병원 사진 띠(`#mg-intro`)는 2026-12-12 삭제(사용자 요청). 마커 밖 블록은 columns.html 에서 손으로 고치고 build.py 로 허브 5쪽에 복사한다. 사진은 `assets/magazine/_common/`(원본 번호는 `drafts/photos/common.csv`).
 4. `python -X utf8 -I scripts/check_theme.py check` 로 확인 뒤 기준선 재저장.
+
+## 블로그형 틀 (2026-12-12 확정, 시범 `column-jemo-shaving.html`)
+- 한 편 = 대표 사진 1(머리말 `image_alt:`, 파일 `assets/magazine/<slug>/<slug>-01.webp` 자동) + 본문 사진 4(소제목·문단 뒤 `![alt](assets/magazine/<slug>/<slug>-NN.webp "캡션 한 줄")`). 본문 사진은 4:3(`webp.py` body), 캡션은 장면 설명 한 줄, "환자" 금지, 장비명은 확인본만.
+- 마지막 절 또는 "끗 한의원에서는 이렇게 진행합니다"에는 공간 컷 1장(복도·로비·상담실·시술실 중 글마다 다르게).
+- 칼럼 하단 공통 "홍대 끗 한의원 둘러보기"(`mg:facility`, 사진 4장)는 `scripts/magazine/build.py` 의 `FACILITY` 표로 전부 자동. 외관·간판 컷은 2차 촬영 뒤 교체.
+- 절차: `assign-20.csv` 에 body 줄 추가 → `webp.py assign-20.csv <slug>` → src md 에 사진 줄 → `new_column.py`(전체, entries.json 갱신) → `lint.py` → `build.py --publish <slug>` → `tailwind_extract.js`(새 클래스 있을 때) → `check_theme.py baseline`.
