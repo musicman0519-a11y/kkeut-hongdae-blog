@@ -120,6 +120,83 @@
   "author_line": "서울 마포구 양화로 162, 4층 · 홍대입구역 도보 3분 · 일요일 진료",
   "posts": [
     {
+      "slug": "jemo-permanent",
+      "title": "영구 제모는 없다? 레이저 제모가 반영구인 이유",
+      "category": "concern",
+      "concerns": [
+        "hair"
+      ],
+      "treatments": [
+        "jemo.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "\"영구 제모\"라는 말은 흔하지만 레이저 제모는 정확히는 반영구입니다. 왜 털이 다시 날 수 있는지, 그래도 모량이 눈에 띄게 줄어드는 이유, 회차가 끝난 뒤 유지 시술이 필요한 경우와 호르몬의 영향을 홍대 끗 한의원 원장이 설명합니다.",
+      "image": "assets/magazine/jemo-permanent/jemo-permanent-01.webp",
+      "image_alt": "영구 제모는 없다? 레이저 제모가 반영구인 이유"
+    },
+    {
+      "slug": "jemo-brazilian",
+      "title": "브라질리언 제모 1년권, 처음 받을 때 준비와 간격",
+      "category": "guide",
+      "concerns": [
+        "hair"
+      ],
+      "treatments": [
+        "jemo.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "브라질리언 제모는 부위가 민감하고 인그로운 헤어·모낭염이 흔해 준비가 중요합니다. 첫 시술 전 면도와 복장, 3~4주 간격을 지키는 이유, 시술 사이에 면도는 되고 왁싱은 안 되는 이유, 1년권을 쓰는 법을 홍대 끗 한의원 원장이 설명합니다.",
+      "image": "assets/magazine/jemo-brazilian/jemo-brazilian-01.webp",
+      "image_alt": "브라질리언 제모 1년권, 처음 받을 때 준비와 간격"
+    },
+    {
+      "slug": "jemo-facial",
+      "title": "여성 얼굴 솜털 제모, 화장이 들뜨는 이유와 시술 전 알아둘 것",
+      "category": "guide",
+      "concerns": [
+        "hair",
+        "dry"
+      ],
+      "treatments": [
+        "jemo.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "얼굴 솜털은 가늘고 색이 연해 몸 제모와 다르게 접근합니다. 솜털이 화장을 들뜨게 하는 이유, 레이저가 솜털에 반응하는 정도, 얼굴 솜털 제모 1년권의 회차와 간격, 면도와 왁싱 대신 지킬 것, 시술 뒤 주의를 홍대 끗 한의원 원장이 설명합니다.",
+      "image": "assets/magazine/jemo-facial/jemo-facial-01.webp",
+      "image_alt": "여성 얼굴 솜털 제모, 화장이 들뜨는 이유와 시술 전 알아둘 것"
+    },
+    {
+      "slug": "jemo-pain",
+      "title": "턱수염 레이저 제모, 아픈가요 — 쿨링과 마취의 차이",
+      "category": "guide",
+      "concerns": [
+        "hair",
+        "acne"
+      ],
+      "treatments": [
+        "jemo.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "남성 수염 제모에서 가장 많은 질문은 통증입니다. 레이저 제모가 왜 따끔한지, 쿨링과 마취 연고는 무엇이 다른지, 면도 트러블·모낭염이 있을 때 어떻게 하는지 정리합니다.",
+      "image": "assets/magazine/jemo-pain/jemo-pain-01.webp",
+      "image_alt": "턱수염 레이저 제모, 아픈가요 — 쿨링과 마취의 차이"
+    },
+    {
+      "slug": "jemo-interval",
+      "title": "홍대 레이저 제모, 몇 회·몇 주 간격이 맞을까",
+      "category": "guide",
+      "concerns": [
+        "hair"
+      ],
+      "treatments": [
+        "jemo.html"
+      ],
+      "date": "2026. 11.",
+      "summary": "레이저 제모는 털의 성장 주기 때문에 여러 번 나눠 받습니다. 3~4주 간격과 최소 21일의 이유, 부위별 회차, 1년권을 쓰는 법을 원장이 설명합니다.",
+      "image": "assets/magazine/jemo-interval/jemo-interval-01.webp",
+      "image_alt": "홍대 레이저 제모, 몇 회·몇 주 간격이 맞을까"
+    },
+    {
       "featured": 1,
       "slug": "jemo-shaving",
       "title": "제모 전 면도, 왜 꼭 해야 할까?",
