@@ -7,7 +7,7 @@ related: jemo.html|레이저 제모 시술 보기
 date: 2026. 07.
 summary: 털의 길이가 짧을 때 시술이 더 효과적인 이유, 인그로운 헤어를 병원에서 정리해야 하는 이유, 시술 후 일주일의 관리법까지.
 keywords: 홍대 레이저 제모, 제모 전 면도
-seotitle: 제모 전 면도 왜 해야 할까 | 홍대 레이저 제모 관리법 — 끗 한의원 원장 칼럼
+seotitle: 홍대 레이저 제모 전 면도 — 왜 꼭 해야 할까 | 끗 한의원
 seodesc: 레이저 제모 전 면도가 필요한 이유, 인그로운 헤어를 병원에서 정리해야 하는 이유, 시술 후 일주일 관리법까지. 홍대 끗 한의원 원장 칼럼. 홍대·합정·신촌 피부 시술, 끗 한의원.
 image_alt: 홍대 끗 한의원 원장이 레이저 제모 핸드피스로 시술하는 장면
 photos: jemo-shaving-01, jemo-shaving-02, jemo-shaving-03, jemo-shaving-04, jemo-shaving-05
