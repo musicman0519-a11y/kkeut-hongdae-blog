@@ -1,6 +1,6 @@
 # 매거진 나머지 21편 발행 계획 (블로그형 틀 적용)
 
-작성일: 2026-12-12 · 요청: "나머지 매거진 글들도 발행해 줄 수 있을까? 계획을 세워 줘" · 상태: **계획, 결정 대기**
+작성일: 2026-12-12 · 요청: "나머지 매거진 글들도 발행해 줄 수 있을까? 계획을 세워 줘" · 상태: **진행 중 — 1차 제모 5편 완료·커밋 0c9bc55(2026-12-12), 푸시 대기. 다음 2차**
 틀: `docs/plans/magazine-blog-pilot.md`(시범 1편 완료·배포) · 절차: `docs/magazine-editorial.md` "블로그형 틀" 절 · 사진 배정 원본: `docs/marketing/photo-assign-20.md` + `drafts/photos/assign-20.csv`
 
 ## 0. 대상과 지금 상태
@@ -24,7 +24,7 @@
 ## 2. 배치 (각 1.5~2시간, 배치마다 화면 확인 → 요청 시 푸시)
 | 차 | 축 | 글(슬러그) | 사진 재료 |
 |---|---|---|---|
-| 1차 | 제모 5 | jemo-interval(붙여 주신 글) · jemo-pain · jemo-facial · jemo-brazilian · jemo-permanent | 원장 제모 13장(4178~4196) + 상담 + 공간 |
+| 1차 ✅ | 제모 5 | jemo-interval(붙여 주신 글) · jemo-pain · jemo-facial · jemo-brazilian · jemo-permanent | 원장 제모 13장(4178~4196) + 상담 + 공간 |
 | 2차 | 토닝·색소 3 + 여드름·모공 3 | toning-pico · toning-aftercare · pigment-types · acne-care · acne-demodex · pores | 피코 블로그 사진, 피부 분석 화면(3991 블러), 크라이오 4219, 아쿠아필 블로그, 공간 |
 | 3차 | 리프팅·바디 4 | lifting-devices · lifting-jawline · lifting-aftercare · lifting-body | 인모드 4225 등(블러본), 온다·포텐자 블로그, 공간 |
 | 4차 | 피부관리·한방·첫 방문 7 | clinic-vs-esthetic · barrier-signs · constitution-skin · why-hanuiwon · first-consult · how-cost-works · **summer-skin-care(재작업)** | 직원 관리 4209·4221, 상담 4137·4141, 접수·로비·브로슈어 |
