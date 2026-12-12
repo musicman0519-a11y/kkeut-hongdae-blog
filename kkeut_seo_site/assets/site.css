@@ -35,6 +35,13 @@ h1, h2 { font-family: 'Gowun Batang', serif; letter-spacing: -0.01em; }
 .mg-fig--tall img { max-width: 560px; margin-left: auto; margin-right: auto; }
 @media (max-width: 799px) { .mg-fig--tall img { max-width: 80%; } }
 .mg-fig figcaption { margin-top: .55em; font-size: 13px; line-height: 1.5; color: rgba(0,0,0,.45); text-align: center; word-break: keep-all; }
+/* 피부 Q&A(faq.html, scripts/faq/build.py): 접힘 질문 + 답변 안 메모 박스 */
+details.faq summary { list-style: none; }
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after { content: "+"; margin-left: auto; flex-shrink: 0; font-size: 22px; line-height: 1; color: #E0507A; }
+details.faq[open] summary::after { content: "\2212"; }
+details.faq[open] { background: #FFF7F9; }
+details.faq .faq-note { padding: .25em 0 .25em .9em; font-size: 14px; }
 /* 첫 화면 분할 배너(index.html #hero, scripts/theme/banner_photo.py --layout split): 왼쪽 글 칸은 1400px 컨테이너의 왼쪽 여백에 맞추고, 사진 왼쪽 가장자리를 pinksoft 로 살짝 녹인다 */
 @media (min-width: 768px) {
   #hero .hero-text { padding-left: max(2.5rem, calc((100vw - 1400px) / 2 + 2.5rem)); }

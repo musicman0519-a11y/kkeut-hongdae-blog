@@ -13,6 +13,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/about.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -36,8 +37,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -58,6 +59,7 @@
     "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/acne.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -94,8 +96,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -113,6 +115,7 @@
     "assets/tailwind.css",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/antiaging-center.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -155,8 +158,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -176,6 +179,7 @@
     "column-summer-skin-care.html",
     "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/antiaging.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -214,8 +218,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -242,6 +246,7 @@
     "columns.html",
     "columns.html#tag=acne",
     "columns.html#tag=scar",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-acne-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -263,8 +268,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -290,6 +295,7 @@
     "column-pores.html",
     "columns.html",
     "columns.html#tag=acne",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-acne-demodex.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -310,8 +316,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -335,6 +341,7 @@
     "column-pores.html",
     "columns.html",
     "columns.html#tag=dry",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-barrier-signs.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -357,8 +364,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -384,6 +391,7 @@
     "columns.html",
     "columns.html#tag=acne",
     "columns.html#tag=dry",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-clinic-vs-esthetic.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -405,8 +413,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -432,6 +440,7 @@
     "columns.html",
     "columns.html#tag=acne",
     "columns.html#tag=dry",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-constitution-skin.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -452,8 +461,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -476,6 +485,7 @@
     "column-clinic-vs-esthetic.html",
     "column-how-cost-works.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-first-consult.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -496,8 +506,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -519,6 +529,7 @@
     "column-clinic-vs-esthetic.html",
     "column-first-consult.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-how-cost-works.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -540,8 +551,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -565,6 +576,7 @@
     "column-jemo-pain.html",
     "columns.html",
     "columns.html#tag=hair",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-jemo-brazilian.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -586,8 +598,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -614,6 +626,7 @@
     "columns.html",
     "columns.html#tag=dry",
     "columns.html#tag=hair",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-jemo-facial.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -635,8 +648,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -661,6 +674,7 @@
     "column-jemo-shaving.html",
     "columns.html",
     "columns.html#tag=hair",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-jemo-interval.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -682,8 +696,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -709,6 +723,7 @@
     "columns.html",
     "columns.html#tag=acne",
     "columns.html#tag=hair",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-jemo-pain.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -730,8 +745,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -756,6 +771,7 @@
     "column-pores.html",
     "columns.html",
     "columns.html#tag=hair",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-jemo-permanent.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -777,8 +793,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -802,6 +818,7 @@
     "column-jemo-pain.html",
     "columns.html",
     "columns.html#tag=hair",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-jemo-shaving.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -823,8 +840,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -849,6 +866,7 @@
     "column-toning-aftercare.html",
     "columns.html",
     "columns.html#tag=elasticity",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-lifting-aftercare.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -870,8 +888,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -897,6 +915,7 @@
     "columns.html#tag=diet",
     "columns.html#tag=elasticity",
     "diet.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-lifting-body.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -918,8 +937,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -944,6 +963,7 @@
     "column-toning-pico.html",
     "columns.html",
     "columns.html#tag=elasticity",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-lifting-devices.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -965,8 +985,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -992,6 +1012,7 @@
     "columns.html",
     "columns.html#tag=contour",
     "columns.html#tag=elasticity",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-lifting-jawline.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1013,8 +1034,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1039,6 +1060,7 @@
     "column-toning-pico.html",
     "columns.html",
     "columns.html#tag=pigment",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-pigment-types.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1060,8 +1082,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1088,6 +1110,7 @@
     "columns.html",
     "columns.html#tag=acne",
     "columns.html#tag=elasticity",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-pores.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1109,8 +1132,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1134,6 +1157,7 @@
     "columns.html",
     "columns.html#tag=dry",
     "columns.html#tag=pigment",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-summer-skin-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1155,8 +1179,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1181,6 +1205,7 @@
     "column-toning-pico.html",
     "columns.html",
     "columns.html#tag=pigment",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-toning-aftercare.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1202,8 +1227,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1228,6 +1253,7 @@
     "column-pigment-types.html",
     "columns.html",
     "columns.html#tag=pigment",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-toning-pico.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1249,8 +1275,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1275,6 +1301,7 @@
     "column-constitution-skin.html",
     "columns.html",
     "columns.html#tag=dry",
+    "faq.html",
     "https://hongdaekkeutclinic.com/column-why-hanuiwon.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1295,8 +1322,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1344,6 +1371,7 @@
     "column-toning-pico.html",
     "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/columns.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1364,8 +1392,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1385,6 +1413,7 @@
     "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/diet.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -1416,8 +1445,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1435,6 +1464,7 @@
     "assets/tailwind.css",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/face-contour.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -1472,8 +1502,92 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
+   },
+   "crlf": false
+  },
+  "faq.html": {
+   "title": "홍대 피부 진료 Q&amp;A 20문 — 여드름·기미·리프팅·토닝 | 끗 한의원",
+   "description": "여드름·여드름 흉터, 기미·홍조, 리프팅·탄력, 스킨부스터·토닝·모공까지 홍대 끗 한의원 피부 진료실에서 자주 받는 질문 20가지를 정리했습니다. 효과·주기·부작용과 먼저 진료가 필요한 경우를 함께 안내합니다.",
+   "canonical": "https://hongdaekkeutclinic.com/faq.html",
+   "og_url": "https://hongdaekkeutclinic.com/faq.html",
+   "h1": "홍대 피부 진료 Q&amp;A",
+   "jsonld": [
+    "{ \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [ { \"@type\": \"Question\", \"name\": \"생리 전마다 턱에 여드름이 올라와요. 한약으로도 좋아질 수 있나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"월경 주기에 따라 반복되는 턱 여드름은 한약을 포함한 복합 치료를 고려할 수 있지만, 먼저 원인을 확인하는 것이 순서입니다. 생리 전후로 반복되는 턱·입 주변 여드름은 호르몬 변화에 수면, 스트레스, 소화 상태가 겹쳐 나타나는 경우가 많습니다. 한의원에서는 피부 상태와 함께 월경 주기, 수면, 소화를 진찰해 한약을 처방하고, 필요하면 압출이나 외용 관리를 함께 진행합니다. 처방은 내원할 때마다 피부 반응을 보며 조정합니다. 이럴 땐 먼저 진료를 받으세요: 생리 불순이 심하거나 체모 증가, 급격한 체중 변화가 함께 있다면 호르몬 질환 확인을 위해 산부인과 또는 내분비 검사를 먼저 받아 보세요.\" } }, { \"@type\": \"Question\", \"name\": \"피부과에서 받은 여드름 약을 먹고 있는데, 여드름 한약을 같이 먹어도 되나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"함께 복용할 수 있는 경우가 많지만, 지금 드시는 약의 이름과 복용 기간을 먼저 알려 주셔야 합니다. 이소트레티노인, 항생제, 호르몬제 등은 약마다 주의할 점이 다릅니다. 진료 때 약 봉투나 처방전을 가져오시면 성분을 확인한 뒤 한약 처방 여부와 복용 간격을 정합니다. 처방받은 약은 임의로 끊지 마시고, 변경이 필요하면 처방한 의사와 상의해 주세요. 이소트레티노인 복용 중 받은 혈액검사 결과가 있다면 함께 보여 주시면 더 안전하게 관리할 수 있습니다. 이럴 땐 먼저 진료를 받으세요: 복용 중 피부 발진, 심한 소화 불편, 피로감이나 눈·피부가 노래지는 증상이 생기면 복용을 멈추고 바로 연락해 주세요.\" } }, { \"@type\": \"Question\", \"name\": \"여드름, 한의원 치료도 효과가 있나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"반복되는 염증성 여드름에 한약·침·외치 등을 조합해 관리하며, 효과는 피부 상태와 몸 상태에 따라 다릅니다. 한의원에서는 여드름을 피부 표면의 증상과 함께 열감, 소화, 수면, 스트레스 같은 몸 상태와 연결해 진찰합니다. 이를 바탕으로 한약, 침·약침, 압출, 외용 관리를 상태에 맞게 조합합니다. 한약 치료에 관한 임상 연구가 있지만 아직 연구 수와 규모가 충분하다고 보기는 어렵습니다. 그래서 모든 분께 같은 결과를 약속할 수 없으며, 일정 기간마다 경과를 함께 확인합니다. 이럴 땐 먼저 진료를 받으세요: 단단하고 아픈 결절이 많거나 흉터가 빠르게 생긴다면 피부과 치료를 먼저 또는 함께 받는 것이 좋습니다.\" } }, { \"@type\": \"Question\", \"name\": \"여드름 치료, 한의원과 피부과는 무엇이 다른가요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"피부과는 약물과 장비로 병변을 직접 치료하고, 한의원은 침·한약 등으로 재발에 영향을 주는 몸 상태까지 함께 보는 데 초점을 둡니다. 피부과에서는 바르는 약, 먹는 약(항생제, 이소트레티노인 등), 압출, 레이저 등으로 여드름을 직접 치료합니다. 한의원에서는 침·약침·한약과 외치를 이용하고, 수면·소화·스트레스처럼 재발에 영향을 주는 요인을 함께 살핍니다. 어느 쪽이 더 낫다기보다 상태에 따라 맞는 방법이 다릅니다. 복용 중인 약을 서로 공유하면 두 치료를 함께 받을 수도 있습니다. 청소년은 성장기이므로 체중과 상태에 맞춰 처방 용량을 정합니다. 비용 면에서는 침 치료 등은 건강보험이 적용되고, 피부 질환 한약과 약침은 대부분 비급여입니다. 이럴 땐 먼저 진료를 받으세요: 고름과 통증이 심한 결절, 감염이 의심되는 상태, 검사가 필요한 경우에는 피부과 진료를 먼저 받으세요.\" } }, { \"@type\": \"Question\", \"name\": \"여드름 흉터 치료는 꼭 패키지로 받아야 하나요? 일부만 받을 수는 없나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"흉터의 범위와 종류에 따라 다르며, 범위가 좁다면 부위별 치료나 회차별 진행을 상담할 수 있습니다. 흉터 치료는 한 번에 끝나지 않고 여러 차례 반복하는 경우가 많아 회차를 묶어 안내하는 곳이 많습니다. 하지만 필요한 횟수와 범위는 흉터의 개수, 깊이, 모양에 따라 사람마다 다릅니다. 진료 때 흉터 범위를 함께 확인하고, 얼굴 전체가 아닌 부위별 치료가 가능한지, 회차별 비용이 어떻게 되는지 시작 전에 안내해 드립니다. 비급여 진료비용은 시술 안내에서 항목별로 확인하실 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"여드름 흉터 치료에서 서브시전과 새살침은 무엇이 다른가요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"둘 다 바늘로 흉터 아래를 다루는 방법으로, 서브시전은 피부과에서 유착을 끊는 시술이고 새살침은 한의원에서 침으로 유착을 풀고 재생을 돕는 치료입니다. 서브시전은 특수 바늘로 흉터를 아래로 당기는 섬유 유착을 끊어 주는 시술입니다. 새살침은 침으로 흉터 부위의 유착을 풀고 진피를 자극해 재생을 돕는 치료로, 보통 2~4주 간격으로 여러 차례 진행합니다. 두 방법의 효과를 직접 비교한 연구는 많지 않아 어느 쪽이 낫다고 단정하기 어렵습니다. 피부가 당겨 들어간 물결 모양 흉터는 유착을 풀어 주는 치료가 도움이 되는 경우가 많고, 좁고 깊은 송곳 모양 흉터는 다른 방법을 함께 고려합니다. 부작용 안내: 치료 후 멍, 부기, 붉은기가 며칠에서 1~2주 이어질 수 있고, 드물게 염증이나 색소침착이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"오래된 패인 여드름 흉터도 지금 치료할 수 있나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"완전히 없애기는 어렵지만, 오래된 흉터도 여러 차례 치료로 깊이와 굴곡을 줄여 덜 보이게 할 수 있습니다. 패인 흉터는 진피가 손상되어 생긴 것이라 원래 피부로 완전히 되돌리기는 어렵습니다. 치료 목표는 흉터의 깊이와 그림자를 줄여 눈에 덜 띄게 하는 것입니다. 흉터 모양(송곳형, 상자형, 물결형)과 깊이를 먼저 확인한 뒤 방법을 조합하고, 염증성 여드름이 남아 있다면 먼저 가라앉힌 뒤 시작합니다. 변화는 보통 2~3개월에 걸쳐 서서히 나타납니다. 부작용 안내: 치료 방법에 따라 붉은기, 멍, 부기, 색소침착이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"패인 흉터는 치료하면 얼마나 좋아지나요? 완전히 없어지나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"개선 정도는 흉터의 유형과 깊이에 따라 달라 숫자로 약속드리기 어렵고, 완전히 없어지지는 않습니다. 물결형이나 상자형 흉터는 비교적 반응이 좋은 편이고, 좁고 깊은 송곳형 흉터는 개선 속도가 더딘 편입니다. 연구마다 개선 정도가 다르게 보고되기 때문에 '몇 % 좋아진다'고 말씀드리지 않습니다. 대신 치료 전 같은 조명과 각도로 사진을 남겨 두고, 일정 회차마다 비교하며 계속 진행할지 함께 판단합니다. 부작용 안내: 치료 방법에 따라 멍, 붉은기, 색소침착이 생길 수 있고, 드물게 감염이나 결절이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"레이저가 걱정되는데, 한의원에서도 기미 치료를 받을 수 있나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"한약 등 몸 상태를 함께 보는 치료를 받을 수 있으며, 어떤 방법이든 자외선 차단과 생활 관리가 바탕이 되어야 합니다. 기미는 자외선, 호르몬 변화, 피부 자극 등이 겹쳐 생기고 재발이 잦아 '완치'보다 '조절'을 목표로 합니다. 한의원에서는 몸 상태를 진찰해 한약을 처방하고, 보통 3개월 정도 지난 뒤 반응을 평가합니다. 한약이 기미에 미치는 효과에 관한 근거는 아직 제한적이므로 자외선 차단과 생활 관리를 꼭 함께 해야 합니다. 레이저가 걱정되신다면 진료 때 말씀해 주세요. 레이저 없이 진행하는 방법과 함께 고려할 수 있는 방법의 장단점을 설명해 드립니다. 이럴 땐 먼저 진료를 받으세요: 갑자기 생긴 색소, 모양이 불규칙하거나 크기가 빠르게 변하는 점은 피부과 진료로 먼저 확인하세요.\" } }, { \"@type\": \"Question\", \"name\": \"얼굴이 자주 빨개져요. 안면홍조도 치료가 되나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"원인과 유형을 먼저 확인하면 붉어지는 빈도와 정도를 줄이는 치료가 가능하지만, 재발이 잦아 꾸준한 관리가 필요합니다. 안면홍조는 갱년기, 감정 변화, 주사(딸기코), 약물 등 원인이 다양해 먼저 원인을 구분하는 것이 중요합니다. 원인에 따라 유발 요인 피하기, 약물, 혈관 레이저 등의 치료를 하며, 주사는 좋아졌다 나빠지기를 반복하는 만성 질환입니다. 한의원에서는 열감, 땀, 수면, 소화 상태를 함께 보고 한약·침 등으로 붉어지는 빈도와 지속 시간을 줄이는 것을 목표로 합니다. 급격한 온도 변화, 사우나, 음주, 맵고 뜨거운 음식은 홍조를 악화시킬 수 있습니다. 이럴 땐 먼저 진료를 받으세요: 홍조와 함께 두근거림, 설사, 체중 감소가 있거나 복용 중인 약을 바꾼 뒤 시작됐다면 내과 진료로 원인을 확인하세요.\" } }, { \"@type\": \"Question\", \"name\": \"한의원 홍조 치료와 피부과 레이저는 어떻게 다른가요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"목표가 다릅니다. 혈관 레이저는 확장된 혈관 자체를, 한의원 치료는 얼굴이 달아오르는 빈도와 지속 시간을 줄이는 데 초점을 둡니다. 늘 붉은 상태가 이어지거나 실핏줄(모세혈관 확장)이 뚜렷하게 보이는 경우에는 혈관 레이저가 먼저 고려됩니다. 열감과 함께 얼굴이 자주 달아오르거나 수면, 소화, 갱년기 증상이 함께 있는 경우에는 한약·침 치료를 고려할 수 있습니다. 두 치료는 함께 받을 수 있으며, 한의원 치료는 보통 3~4개월 단위로 경과를 봅니다. 위장이 예민하다면 처방 전에 말씀해 주세요. 소화 상태에 맞춰 처방을 조정합니다.\" } }, { \"@type\": \"Question\", \"name\": \"울쎄라와 써마지는 무엇이 다른가요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"울쎄라는 초음파로 근막 부근의 깊은 층을, 써마지는 고주파로 진피층을 데워 탄력을 돕는 장비입니다. 턱선과 볼 처짐이 주된 고민이면 깊은 층에 작용하는 초음파 리프팅이, 얇아진 피부·잔주름·피부결이 고민이면 고주파 리프팅이 먼저 고려되는 경우가 많습니다. 두 고민이 함께 있다면 간격을 두고 병행하기도 합니다. 변화는 콜라겐이 재생되면서 2~3개월에 걸쳐 서서히 나타납니다. 피부가 얇고 얼굴 지방이 적다면 볼패임 위험이 있어 범위와 강도 설계가 중요합니다. 부작용 안내: 붉은기, 부기, 일시적인 저림이 생길 수 있고, 드물게 화상이나 물집, 볼패임이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"얼굴살이 없는 편인데, 리프팅을 받아도 볼패임이 생기지 않을까요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"위험을 완전히 없앨 수는 없지만, 줄일 부위와 보존할 부위를 나눠 깊이와 강도를 조절하면 위험을 줄일 수 있습니다. 볼패임은 보존해야 할 앞볼과 광대 아래 지방층까지 에너지가 전달될 때 생길 수 있습니다. 지방이 적은 얼굴은 시술 범위와 깊이, 샷 수를 보수적으로 설계하고, 필요하면 탄력 위주의 방법을 먼저 고려합니다. 시술 후 볼이 꺼져 보인다면 바로 시술받은 곳에 알리고 경과를 확인받으세요. 부작용 안내: 붉은기, 부기, 일시적인 저림이 생길 수 있고, 드물게 화상이나 물집, 볼패임이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"한의원 리프팅과 일반 병원 리프팅은 무엇이 다른가요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"한의원 리프팅은 매선(녹는 실)과 침 등을 중심으로 하며, 방법과 관리 주기가 장비 리프팅과 다릅니다. 매선은 몸에서 녹는 실을 피부 아래에 넣어 조직을 자극하는 방법으로, 보통 2~4주 간격으로 여러 차례 진행한 뒤 유지 관리를 합니다. 병원에서는 초음파·고주파 장비나 실 리프팅 등을 사용합니다. 어느 방법이 더 낫다기보다 처짐 정도, 피부 두께, 회복 기간에 대한 부담에 따라 맞는 방법이 다릅니다. 부작용 안내: 매선 후 부기, 멍, 당김이 생길 수 있고, 드물게 실이 만져지거나 염증이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"온다리프팅을 받다가 중단하면 오히려 더 처지나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"시술을 중단했다고 원래보다 더 처지는 것은 아니며, 시간이 지나면서 자연스러운 노화가 이어지는 것입니다. 온다리프팅은 마이크로파 에너지를 이용하는 장비로, 시술 직후 가벼운 탄력감, 2~4주 무렵 윤곽 변화, 1~3개월에 걸친 탄력 변화가 나타난다고 안내됩니다. 처음에는 약 한 달 간격으로 2~3회 받는 경우가 많고, 유지 기간은 6개월에서 1년 정도로 알려져 있지만 체중, 나이, 피부 두께에 따라 다릅니다. 유지 시술은 필수가 아니며, 원하는 상태와 변화 속도에 맞춰 결정하시면 됩니다. 부작용 안내: 붉은기, 열감, 부기가 생길 수 있고, 드물게 화상이나 물집이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"스킨부스터 종류가 많은데 무엇을 받아야 하나요? 계속 맞아도 괜찮나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"제품 이름보다 속건조, 피부결, 탄력 저하 중 주된 고민을 먼저 정하고 그에 맞는 성분을 고르는 것이 순서입니다. 히알루론산 계열은 수분, PN(폴리뉴클레오타이드) 계열은 재생, 콜라겐 생성 유도형은 탄력, 동종진피(ECM) 계열은 피부 구조 보충을 목표로 하는 등 성분마다 역할이 다릅니다. 반복 시술 간격과 횟수는 제품과 피부 상태에 따라 정합니다. 피부에 주입하는 제품은 식품의약품안전처 허가를 받은 의약품·의료기기인지 확인하세요. 화장품을 피부 속에 주입하는 것은 허용되지 않습니다. 부작용 안내: 멍, 부기, 주사 자국이 생길 수 있고, 드물게 멍울(결절)이나 감염이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"한의원 약침 스킨부스터는 피부과 스킨부스터와 어떻게 다른가요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"재생·보습·탄력이라는 목적은 비슷하지만, 한의원은 한약재에서 추출한 약침액을 침 치료와 함께 사용한다는 점이 다릅니다. 약침은 한약재 추출 성분을 정제해 경혈이나 피부에 주입하는 치료입니다. 피부과 스킨부스터는 히알루론산, PN 등 허가받은 제품을 사용합니다. 사용하는 약침액의 종류와 성분, 조제 기관은 진료 때 확인하실 수 있습니다. 화장품을 피부에 주입하거나 흡수시키는 방식은 약침이 아닙니다. 부작용 안내: 붉은기, 멍, 부기가 생길 수 있고, 드물게 염증이나 알레르기 반응이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"레이저 토닝은 몇 번 받아야 효과가 있나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"보통 1~2주 간격으로 5~10회 이상 안내되지만, 색소의 종류와 깊이에 따라 개인차가 큽니다. 기미처럼 재발하는 색소는 횟수를 정해 두기보다 1~2회마다 반응을 확인하며 출력과 간격을 조정하는 것이 안전합니다. 너무 짧은 간격으로 강하게 반복하면 오히려 색소가 짙어지거나 하얀 반점(저색소)이 생길 수 있습니다. 일정 회차가 지나도 변화가 없다면 진단을 다시 하고 다른 치료로 바꾸는 것을 검토합니다. 자외선 차단과 보습은 함께 해야 합니다. 부작용 안내: 붉은기, 일시적인 색소 짙어짐이 생길 수 있고, 드물게 하얀 반점(저색소)이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"피코토닝과 레이저토닝은 무엇이 다른가요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"레이저가 피부에 닿는 시간(펄스)의 길이가 다릅니다. 피코토닝은 피코초 단위의 더 짧은 펄스로 색소를 잘게 부숩니다. 두 시술 모두 색소와 피부 톤 개선이 목적이라 쓰임이 겹치며, 피부 상태에 따라 선택하거나 함께 사용합니다. 기미에서는 두 방식의 효과 차이가 크지 않았다는 연구 결과도 있어, 장비 종류보다 색소 진단과 출력·간격 조절이 더 중요합니다. 부작용 안내: 붉은기, 일시적인 색소 짙어짐이 생길 수 있고, 드물게 하얀 반점(저색소)이 생길 수 있습니다.\" } }, { \"@type\": \"Question\", \"name\": \"포텐자는 어떤 주기로 받나요? 겨울에도 받을 수 있나요?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"보통 3~4주 간격으로 3~5회 정도 안내되며, 겨울에도 받을 수 있지만 보습 관리가 더 중요합니다. 포텐자는 미세 바늘로 진피에 고주파를 전달하는 장비로, 팁과 깊이, 강도에 따라 결과가 달라 모공 유형(피지형, 탄력 저하형, 흉터형)을 먼저 진단합니다. 붉은기와 열감은 보통 몇 시간에서 1~3일 안에 가라앉습니다. 겨울은 자외선 부담이 적은 대신 피부가 건조해지기 쉬워, 시술 후 보습과 자극 줄이기에 더 신경 써야 합니다. 부작용 안내: 붉은기, 열감, 점상출혈이 생길 수 있고, 드물게 색소침착이나 감염이 생길 수 있습니다.\" } } ] }",
+    "{ \"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [ { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\" }, { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"피부 Q&A\", \"item\": \"https://hongdaekkeutclinic.com/faq.html\" } ] }"
+   ],
+   "hrefs": [
+    "#",
+    "#cat-1",
+    "#cat-2",
+    "#cat-5",
+    "#cat-6",
+    "#sk-004",
+    "#sk-005",
+    "#sk-007",
+    "#sk-010",
+    "#sk-012",
+    "#sk-014",
+    "#sk-022",
+    "#sk-024",
+    "#sk-025",
+    "#sk-059",
+    "#sk-063",
+    "#sk-067",
+    "#sk-069",
+    "#sk-085",
+    "#sk-089",
+    "#sk-091",
+    "#sk-099",
+    "#sk-104",
+    "#sk-114",
+    "about.html",
+    "assets/site.css",
+    "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-constitution-skin.html",
+    "column-how-cost-works.html",
+    "column-lifting-aftercare.html",
+    "column-lifting-body.html",
+    "column-lifting-devices.html",
+    "column-lifting-jawline.html",
+    "column-pigment-types.html",
+    "column-pores.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
+    "columns.html",
+    "faq.html",
+    "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5857",
+    "https://hongdaekkeutclinic.com/faq.html",
+    "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
+    "https://pf.kakao.com/_xgTJnX/chat",
+    "https://www.instagram.com/kkeut_clinic_hongdae",
+    "https://www.kkeutclinic-hongdae.co.kr",
+    "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&amp;medid=AA000228",
+    "https://www.youtube.com/@kkeutclinic-hongdae",
+    "index.html",
+    "index.html#booking",
+    "index.html#event",
+    "magazine-care.html",
+    "magazine-concern.html",
+    "magazine-first-visit.html",
+    "magazine-guide.html",
+    "magazine-note.html",
+    "scar-center.html",
+    "skinbooster.html",
+    "tel:023248880",
+    "toning.html",
+    "treatments.html"
+   ],
+   "old_colors": {},
+   "arbitrary_colors": [],
+   "blocks": {
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1515,6 +1629,7 @@
     "columns.html#tag=scar",
     "diet.html",
     "face-contour.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/index.html",
     "https://map.kakao.com/?q=%ED%99%8D%EB%8C%80%20%EB%81%97%ED%95%9C%EC%9D%98%EC%9B%90",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
@@ -1543,8 +1658,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1568,6 +1683,7 @@
     "column-jemo-shaving.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/jemo.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -1596,8 +1712,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1619,6 +1735,7 @@
     "column-lifting-jawline.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/lifting.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -1648,8 +1765,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1680,6 +1797,7 @@
     "column-summer-skin-care.html",
     "column-toning-aftercare.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/magazine-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1700,8 +1818,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1734,6 +1852,7 @@
     "column-pigment-types.html",
     "column-pores.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/magazine-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1754,8 +1873,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1784,6 +1903,7 @@
     "column-first-consult.html",
     "column-how-cost-works.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/magazine-first-visit.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1804,8 +1924,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1841,6 +1961,7 @@
     "column-lifting-devices.html",
     "column-toning-pico.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/magazine-guide.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1861,8 +1982,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1891,6 +2012,7 @@
     "column-constitution-skin.html",
     "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/magazine-note.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -1911,8 +2033,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1931,6 +2053,7 @@
     "column-acne-care.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/scar-center.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -1967,8 +2090,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -1987,6 +2110,7 @@
     "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/skinbooster.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -2017,8 +2141,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2039,6 +2163,7 @@
     "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/skincare.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -2078,8 +2203,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2095,8 +2220,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-acne-black-peel.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2120,8 +2249,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2138,8 +2267,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-acne-care-gold-ptt.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2162,8 +2295,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2179,8 +2312,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-acne-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2204,8 +2341,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2222,8 +2359,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-acne-marks.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2245,8 +2386,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2263,8 +2404,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-acne-pigment-concern-pico.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2286,8 +2431,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2304,8 +2449,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-acne-pore-scar.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2328,8 +2477,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2346,8 +2495,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-acne-sebum-care-agnes.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2370,8 +2523,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2387,8 +2540,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-aladdin-peel.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2412,8 +2569,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2430,8 +2587,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-back-acne-concern-body-acne.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2454,8 +2615,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2472,8 +2633,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-blackhead-sebum-pore-clearcoco.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2495,8 +2660,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2512,9 +2677,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
+    "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
     "diet.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-body-kkeutda-lifting.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2537,8 +2705,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2554,9 +2722,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
+    "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
     "diet.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-body-shape-care-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2579,8 +2750,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2596,9 +2767,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
+    "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
     "diet.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-body-shrink.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2621,8 +2795,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2638,9 +2812,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
+    "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
     "diet.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-care-body-inmode-lifting.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2662,8 +2839,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2679,8 +2856,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2704,8 +2885,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2721,9 +2902,15 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-jemo-brazilian.html",
+    "column-jemo-facial.html",
+    "column-jemo-interval.html",
+    "column-jemo-pain.html",
+    "column-jemo-permanent.html",
     "column-jemo-shaving.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-concern-laser-hair-removal.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2747,8 +2934,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2767,6 +2954,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-consult.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2789,8 +2977,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2809,6 +2997,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-contour-care-effector.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2830,8 +3019,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2850,6 +3039,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-contour-care-yakchim.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2872,8 +3062,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2892,6 +3082,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-contour-thread-lifting-lifting-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2914,8 +3105,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2931,8 +3122,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-cryo-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2956,8 +3151,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -2974,6 +3169,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-custom-consult.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -2996,8 +3192,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3014,6 +3210,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-custom-high-dose-diet-herbal.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3037,8 +3234,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3054,8 +3251,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-darkcircle-pico-toning-under-eye.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3079,8 +3281,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3096,8 +3298,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-detox-scaling.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3121,8 +3327,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3139,6 +3345,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-diet-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3162,8 +3369,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3182,6 +3389,7 @@
     "assets/tailwind.css",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-dual-laser-flat-wart.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3204,8 +3412,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3221,8 +3429,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-dual-toning.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3246,8 +3459,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3263,8 +3476,10 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-endranheal-eye-custom.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3288,8 +3503,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3305,8 +3520,10 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-exosome.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3330,8 +3547,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3347,9 +3564,15 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-jemo-brazilian.html",
+    "column-jemo-facial.html",
+    "column-jemo-interval.html",
+    "column-jemo-pain.html",
+    "column-jemo-permanent.html",
     "column-jemo-shaving.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-fine-hair-laser-hair-removal.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3373,8 +3596,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3393,6 +3616,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-forehead-filler-cova.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3415,8 +3639,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3432,8 +3656,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-genesis-toning.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3457,8 +3686,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3477,6 +3706,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-glabella-filler-cova.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3499,8 +3729,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3516,8 +3746,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-glutathione-white-care-whitening.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3541,8 +3775,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3558,9 +3792,15 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-jemo-brazilian.html",
+    "column-jemo-facial.html",
+    "column-jemo-interval.html",
+    "column-jemo-pain.html",
+    "column-jemo-permanent.html",
     "column-jemo-shaving.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-hair-removal-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3584,8 +3824,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3601,9 +3841,15 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-jemo-brazilian.html",
+    "column-jemo-facial.html",
+    "column-jemo-interval.html",
+    "column-jemo-pain.html",
+    "column-jemo-permanent.html",
     "column-jemo-shaving.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-hairline-sideburn-brow-laser.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3627,8 +3873,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3644,9 +3890,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
+    "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
     "diet.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-high-dose-body-effector.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3669,8 +3918,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3686,8 +3935,10 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-hydration-yakchim.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3710,8 +3961,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3730,6 +3981,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-indian-band-filler-cova.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3752,8 +4004,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3770,8 +4022,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-inflam-acne-herbal.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3793,8 +4049,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3811,8 +4067,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-inflam-yakchim.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3835,8 +4095,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3852,8 +4112,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-lifting-aftercare.html",
+    "column-lifting-body.html",
+    "column-lifting-devices.html",
+    "column-lifting-jawline.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-inmode-lifting.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3877,8 +4142,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3894,8 +4159,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-jessner-peel-acne-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3919,8 +4188,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3936,8 +4205,10 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-juvelook-skinbooster-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -3961,8 +4232,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -3978,8 +4249,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-lifting-aftercare.html",
+    "column-lifting-body.html",
+    "column-lifting-devices.html",
+    "column-lifting-jawline.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-kkeutda-lifting.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4003,8 +4279,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4020,8 +4296,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-lala-peel.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4045,8 +4325,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4065,6 +4345,7 @@
     "assets/tailwind.css",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-laser-skin-tag-milia-age-spot.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4087,8 +4368,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4104,8 +4385,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-laser-toning-pigment-alex.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4128,8 +4414,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4145,8 +4431,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-laser-toning.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4170,8 +4461,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4187,8 +4478,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-lifting-aftercare.html",
+    "column-lifting-body.html",
+    "column-lifting-devices.html",
+    "column-lifting-jawline.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-lifting-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4212,8 +4508,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4232,6 +4528,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-lifting-jeongan.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4254,8 +4551,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4274,6 +4571,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-lifting-mono-thread-lifting.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4296,8 +4594,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4313,8 +4611,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-lip-pico-toning.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4337,8 +4640,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4354,9 +4657,15 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-jemo-brazilian.html",
+    "column-jemo-facial.html",
+    "column-jemo-interval.html",
+    "column-jemo-pain.html",
+    "column-jemo-permanent.html",
     "column-jemo-shaving.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-men-laser-hair-removal.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4380,8 +4689,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4400,6 +4709,7 @@
     "assets/tailwind.css",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-mole-raised-mole.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4422,8 +4732,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4442,6 +4752,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-mouth-filler-cova-marionette.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4463,8 +4774,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4483,6 +4794,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-nasolabial-filler-cova.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4505,8 +4817,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4522,8 +4834,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-o2derm-oxygen-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4546,8 +4862,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4563,8 +4879,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-lifting-aftercare.html",
+    "column-lifting-body.html",
+    "column-lifting-devices.html",
+    "column-lifting-jawline.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-onda-lifting.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4588,8 +4909,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4605,8 +4926,10 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pdrn-salmon-yakchim-acne.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4630,8 +4953,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4647,8 +4970,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pha-peel-water-glow.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4672,8 +4999,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4689,8 +5016,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pico-dual-toning-pigment.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4714,8 +5046,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4731,8 +5063,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pico-laser-body-pigment.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4756,8 +5093,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4774,6 +5111,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pico-laser-tattoo-tattoo-removal.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4797,8 +5135,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4815,8 +5153,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pico-picofraxel-scar.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4839,8 +5181,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4857,6 +5199,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pico-tattoo-tattoo-removal.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4880,8 +5223,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4897,8 +5240,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pigment-concern-body-toning.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4922,8 +5270,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4939,8 +5287,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pigment-lentigo-freckle-spots.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -4964,8 +5317,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -4982,6 +5335,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pigment-package-concern-custom.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5004,8 +5358,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5021,8 +5375,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pigment-pico-toning.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5046,8 +5405,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5064,8 +5423,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pore-acne-scar-regen.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5088,8 +5451,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5106,6 +5469,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pore-package.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5129,8 +5493,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5146,8 +5510,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-pore.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5171,8 +5539,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5188,8 +5556,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-redness-laser.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5213,8 +5586,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5230,9 +5603,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
+    "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
     "diet.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-remote-diet-herbal-pill.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5255,8 +5631,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5273,8 +5649,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-scar-saesal-laser-laser.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5297,8 +5677,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5315,8 +5695,12 @@
     "acne.html#menu",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-acne-care.html",
+    "column-acne-demodex.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-scar-saesal-pdrn.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5339,8 +5723,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5357,6 +5741,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-sebum-care-acne-package.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5380,8 +5765,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5398,6 +5783,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-semi-permanent-brow-tattoo.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5421,8 +5807,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5439,6 +5825,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-semi-permanent-scalp-tattoo.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5462,8 +5849,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5479,9 +5866,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-constitution-skin.html",
+    "column-lifting-body.html",
     "column-summer-skin-care.html",
     "columns.html",
     "diet.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-shape-care-body-onda.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5504,8 +5894,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5521,8 +5911,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-lifting-aftercare.html",
+    "column-lifting-body.html",
+    "column-lifting-devices.html",
+    "column-lifting-jawline.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-shrink.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5546,8 +5941,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5566,6 +5961,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-side-cheek-filler-cova.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5588,8 +5984,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5605,8 +6001,10 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-skinbooster-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5630,8 +6028,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5647,8 +6045,10 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-skinbooster-endranheal.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5672,8 +6072,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5689,8 +6089,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-skincare-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5714,8 +6118,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5731,8 +6135,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-skincare.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5756,8 +6164,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5773,8 +6181,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-sono-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5798,8 +6210,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5816,6 +6228,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-sunday-firm.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5838,8 +6251,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5858,6 +6271,7 @@
     "assets/tailwind.css",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-syringoma-sebaceous-sebum.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5880,8 +6294,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5898,6 +6312,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-thanks.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5920,8 +6335,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5940,6 +6355,7 @@
     "column-summer-skin-care.html",
     "columns.html",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-under-eye-filler-cova.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -5962,8 +6378,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -5979,8 +6395,12 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-barrier-signs.html",
+    "column-clinic-vs-esthetic.html",
+    "column-pores.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-vitamin-whitening-care.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -6004,8 +6424,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -6022,6 +6442,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-vline-lifting-package.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -6044,8 +6465,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -6061,8 +6482,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-lifting-aftercare.html",
+    "column-lifting-body.html",
+    "column-lifting-devices.html",
+    "column-lifting-jawline.html",
     "column-summer-skin-care.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-volnewmer-lifting.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -6085,8 +6511,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -6103,6 +6529,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-wedding.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -6125,8 +6552,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -6142,8 +6569,13 @@
     "about.html",
     "assets/site.css",
     "assets/tailwind.css",
+    "column-pigment-types.html",
     "column-summer-skin-care.html",
+    "column-toning-aftercare.html",
+    "column-toning-pico.html",
+    "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-whitening-melasma-pigment-concern.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -6167,8 +6599,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -6185,6 +6617,7 @@
     "assets/site.css",
     "assets/tailwind.css",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/t-yearend.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -6207,8 +6640,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -6230,6 +6663,7 @@
     "column-toning-pico.html",
     "column-why-hanuiwon.html",
     "columns.html",
+    "faq.html",
     "https://hongdaekkeutclinic.com/toning.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com",
@@ -6266,8 +6700,8 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   },
@@ -6303,6 +6737,7 @@
     "columns.html",
     "diet.html#menu",
     "face-contour.html#menu",
+    "faq.html",
     "https://hongdaekkeutclinic.com/treatments.html",
     "https://map.naver.com/p/entry/place/2063988521?placePath=%252Fhome%253Fentry%253Dplt&searchType=place&lng=126.9238845&lat=37.5564310&c=15.00,0,0,0,dh",
     "https://pf.kakao.com/_xgTJnX/chat",
@@ -6427,12 +6862,12 @@
    "old_colors": {},
    "arbitrary_colors": [],
    "blocks": {
-    "head_nav": "b4dbc2adbd",
-    "footer_end": "b57f4bc7ac"
+    "head_nav": "116f2c8f79",
+    "footer_end": "4673795eb4"
    },
    "crlf": false
   }
  },
- "sitemap_md5": "0786d33f48",
+ "sitemap_md5": "e7d76538b6",
  "robots_md5": "3507097af9"
 }
