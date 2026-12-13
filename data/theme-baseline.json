@@ -6,7 +6,9 @@
    "canonical": "https://hongdaekkeutclinic.com/about.html",
    "og_url": "https://hongdaekkeutclinic.com/about.html",
    "h1": "홍대 끗 한의원 — 한 끗 차이의 아름다움",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"alternateName\": [\"끗한의원 홍대점\", \"KKEUT Clinic Hongdae\"], \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\", \"image\": \"https://hongdaekkeutclinic.com/assets/og-image.png\", \"logo\": \"https://hongdaekkeutclinic.com/assets/logo-mark.svg\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"양화로 162, 4층 401호\", \"addressLocality\": \"마포구\", \"addressRegion\": \"서울특별시\", \"addressCountry\": \"KR\"}, \"geo\": {\"@type\": \"GeoCoordinates\", \"latitude\": 37.556431, \"longitude\": 126.9238845}, \"hasMap\": \"https://map.naver.com/p/entry/place/2063988521\", \"areaServed\": [\"홍대\", \"합정\", \"신촌\", \"연남\", \"망원\"], \"openingHoursSpecification\": [{\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\"], \"opens\": \"10:30\", \"closes\": \"20:30\"}, {\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Saturday\"], \"opens\": \"10:00\", \"closes\": \"20:30\"}, {\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Sunday\"], \"opens\": \"10:00\", \"closes\": \"18:00\"}], \"founder\": {\"@type\": \"Person\", \"@id\": \"https://hongdaekkeutclinic.com/#doctor\", \"name\": \"강민구\", \"jobTitle\": \"한의사 · 대표원장\", \"worksFor\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}}, \"availableService\": [{\"@type\": \"MedicalTherapy\", \"name\": \"레이저 제모\", \"url\": \"https://hongdaekkeutclinic.com/jemo.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"리프팅\", \"url\": \"https://hongdaekkeutclinic.com/lifting.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"미백·기미·색소 토닝\", \"url\": \"https://hongdaekkeutclinic.com/toning.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"여드름·모공·흉터\", \"url\": \"https://hongdaekkeutclinic.com/acne.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"스킨부스터\", \"url\": \"https://hongdaekkeutclinic.com/skinbooster.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"스킨케어\", \"url\": \"https://hongdaekkeutclinic.com/skincare.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"윤곽·쁘띠\", \"url\": \"https://hongdaekkeutclinic.com/face-contour.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"안티에이징·면역관리\", \"url\": \"https://hongdaekkeutclinic.com/antiaging.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"안티에이징센터\", \"url\": \"https://hongdaekkeutclinic.com/antiaging-center.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"흉터재생센터\", \"url\": \"https://hongdaekkeutclinic.com/scar-center.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"다이어트\", \"url\": \"https://hongdaekkeutclinic.com/diet.html\"}], \"potentialAction\": {\"@type\": \"ReserveAction\", \"target\": \"https://hongdaekkeutclinic.com/index.html#booking\"}, \"sameAs\": [\"https://www.kkeutclinic-hongdae.co.kr\", \"https://www.instagram.com/kkeut_clinic_hongdae\", \"https://www.youtube.com/@kkeutclinic-hongdae\", \"https://pf.kakao.com/_xgTJnX\", \"https://map.naver.com/p/entry/place/2063988521\"]}, {\"@type\": \"AboutPage\", \"@id\": \"https://hongdaekkeutclinic.com/about.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/about.html\", \"name\": \"홍대 끗 한의원 소개 — 한 끗 차이의 아름다움\", \"description\": \"합리적인 가격과 진정성 있는 치료로 확실한 변화를. 한 끗 차이의 아름다움, 홍대 끗 한의원. 일요일 진료, 홍대입구역 도보 3분. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"끗 한의원 소개\", \"item\": \"https://hongdaekkeutclinic.com/about.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -48,7 +50,9 @@
    "canonical": "https://hongdaekkeutclinic.com/acne.html",
    "og_url": "https://hongdaekkeutclinic.com/acne.html",
    "h1": "홍대 여드름 — 여드름 / 모공 / 흉터",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/acne.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/acne.html\", \"name\": \"홍대 여드름·모공·흉터 | 끗 한의원\", \"description\": \"홍대 여드름 치료. 압출이 어려운 염증성 여드름 진정부터 피부톤·탄력 재생, 모공 축소, 흉터 개선까지. 끗 한의원, 일요일 진료, 홍대입구역 3분. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"여드름·모공·흉터\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"여드름·모공·흉터\", \"item\": \"https://hongdaekkeutclinic.com/acne.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -107,7 +111,9 @@
    "canonical": "https://hongdaekkeutclinic.com/antiaging-center.html",
    "og_url": "https://hongdaekkeutclinic.com/antiaging-center.html",
    "h1": "홍대 안티에이징센터 — 안티에이징센터",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/antiaging-center.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/antiaging-center.html\", \"name\": \"안티에이징센터 | 홍대 끗 한의원 — 연령대별 솔루션\", \"description\": \"연령대별 안티에이징 솔루션. 20대의 예방부터 50대의 회복까지, 홍대 끗 한의원 안티에이징센터. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"안티에이징센터\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"안티에이징센터\", \"item\": \"https://hongdaekkeutclinic.com/antiaging-center.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -169,7 +175,9 @@
    "canonical": "https://hongdaekkeutclinic.com/antiaging.html",
    "og_url": "https://hongdaekkeutclinic.com/antiaging.html",
    "h1": "홍대 안티에이징 면역관리 — 안티에이징 / 면역관리",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/antiaging.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/antiaging.html\", \"name\": \"홍대 안티에이징·면역관리 | 끗 한의원\", \"description\": \"홍대 안티에이징·면역관리. 면역력 강화, 피로 회복과 체력 증가, 혈액 순환 개선까지 몸의 바탕을 관리합니다. 끗 한의원. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"안티에이징·면역관리\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"안티에이징·면역관리\", \"item\": \"https://hongdaekkeutclinic.com/antiaging.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -1403,7 +1411,9 @@
    "canonical": "https://hongdaekkeutclinic.com/diet.html",
    "og_url": "https://hongdaekkeutclinic.com/diet.html",
    "h1": "홍대 다이어트 한의원 — 다이어트",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/diet.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/diet.html\", \"name\": \"홍대 다이어트 한의원 | 끗 한의원 — 다이어트 환·핏 다이어트\", \"description\": \"홍대 다이어트 한의원 끗 한의원. 체질 진단 기반 고농도 개인 맞춤 다이어트 환으로 감량부터 유지까지, 요요 없는 체계적인 관리. 일요일 진료, 홍대입구역 도보 3분. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"다이어트\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"다이어트\", \"item\": \"https://hongdaekkeutclinic.com/diet.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -1456,7 +1466,9 @@
    "canonical": "https://hongdaekkeutclinic.com/face-contour.html",
    "og_url": "https://hongdaekkeutclinic.com/face-contour.html",
    "h1": "홍대 윤곽 쁘띠 — 윤곽 / 쁘띠",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/face-contour.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/face-contour.html\", \"name\": \"홍대 윤곽·쁘띠 | 끗 한의원 — 자연스러운 볼륨감\", \"description\": \"홍대 윤곽·쁘띠 시술. 아름다운 얼굴 형태와 없어지는 주름, 과하지 않은 자연스러운 볼륨감. 끗 한의원, 일요일 진료, 홍대입구역 도보 3분. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"윤곽·쁘띠\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"윤곽·쁘띠\", \"item\": \"https://hongdaekkeutclinic.com/face-contour.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -1597,7 +1609,9 @@
    "canonical": "https://hongdaekkeutclinic.com/index.html",
    "og_url": "https://hongdaekkeutclinic.com/index.html",
    "h1": "과하지 않은 자연스러운한 끗 차이의 아름다움",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"alternateName\": [\"끗한의원 홍대점\", \"KKEUT Clinic Hongdae\"], \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\", \"image\": \"https://hongdaekkeutclinic.com/assets/og-image.png\", \"logo\": \"https://hongdaekkeutclinic.com/assets/logo-mark.svg\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"양화로 162, 4층 401호\", \"addressLocality\": \"마포구\", \"addressRegion\": \"서울특별시\", \"addressCountry\": \"KR\"}, \"geo\": {\"@type\": \"GeoCoordinates\", \"latitude\": 37.556431, \"longitude\": 126.9238845}, \"hasMap\": \"https://map.naver.com/p/entry/place/2063988521\", \"areaServed\": [\"홍대\", \"합정\", \"신촌\", \"연남\", \"망원\"], \"openingHoursSpecification\": [{\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\"], \"opens\": \"10:30\", \"closes\": \"20:30\"}, {\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Saturday\"], \"opens\": \"10:00\", \"closes\": \"20:30\"}, {\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Sunday\"], \"opens\": \"10:00\", \"closes\": \"18:00\"}], \"founder\": {\"@type\": \"Person\", \"@id\": \"https://hongdaekkeutclinic.com/#doctor\", \"name\": \"강민구\", \"jobTitle\": \"한의사 · 대표원장\", \"worksFor\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}}, \"availableService\": [{\"@type\": \"MedicalTherapy\", \"name\": \"레이저 제모\", \"url\": \"https://hongdaekkeutclinic.com/jemo.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"리프팅\", \"url\": \"https://hongdaekkeutclinic.com/lifting.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"미백·기미·색소 토닝\", \"url\": \"https://hongdaekkeutclinic.com/toning.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"여드름·모공·흉터\", \"url\": \"https://hongdaekkeutclinic.com/acne.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"스킨부스터\", \"url\": \"https://hongdaekkeutclinic.com/skinbooster.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"스킨케어\", \"url\": \"https://hongdaekkeutclinic.com/skincare.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"윤곽·쁘띠\", \"url\": \"https://hongdaekkeutclinic.com/face-contour.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"안티에이징·면역관리\", \"url\": \"https://hongdaekkeutclinic.com/antiaging.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"안티에이징센터\", \"url\": \"https://hongdaekkeutclinic.com/antiaging-center.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"흉터재생센터\", \"url\": \"https://hongdaekkeutclinic.com/scar-center.html\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"다이어트\", \"url\": \"https://hongdaekkeutclinic.com/diet.html\"}], \"potentialAction\": {\"@type\": \"ReserveAction\", \"target\": \"https://hongdaekkeutclinic.com/index.html#booking\"}, \"sameAs\": [\"https://www.kkeutclinic-hongdae.co.kr\", \"https://www.instagram.com/kkeut_clinic_hongdae\", \"https://www.youtube.com/@kkeutclinic-hongdae\", \"https://pf.kakao.com/_xgTJnX\", \"https://map.naver.com/p/entry/place/2063988521\"]}, {\"@type\": \"WebSite\", \"@id\": \"https://hongdaekkeutclinic.com/#website\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"inLanguage\": \"ko\", \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/index.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/index.html\", \"name\": \"홍대 끗 한의원 | 홍대·합정·신촌 피부 시술 — 제모·리프팅·토닝·여드름, 일요일 진료\", \"description\": \"홍대 피부과·합정 피부과·신촌 피부과를 찾고 계신가요? 홍대입구역 도보 3분 끗 한의원 — 레이저 제모, 리프팅, 미백·기미 토닝, 여드름, 스킨부스터, 다이어트. 일요일 진료.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}}]}"
+   ],
    "hrefs": [
     "#",
     "#booking",
@@ -1669,7 +1683,9 @@
    "canonical": "https://hongdaekkeutclinic.com/jemo.html",
    "og_url": "https://hongdaekkeutclinic.com/jemo.html",
    "h1": "[OK할 때까지 끗!] 남성 레이저 제모",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/jemo.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/jemo.html\", \"name\": \"홍대 레이저 제모 남성·여성 | 끗 한의원 — OK할 때까지, 첫 시술 100원\", \"description\": \"홍대 레이저 제모. OK할 때까지 안 끗나는 제모, 첫 시술 인중·앞턱 100원 이벤트. 남성·여성 제모, 1년 무제한권. 일요일 진료, 홍대입구역 도보 3분. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"레이저 제모\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"레이저 제모\", \"item\": \"https://hongdaekkeutclinic.com/jemo.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -1723,7 +1739,9 @@
    "canonical": "https://hongdaekkeutclinic.com/lifting.html",
    "og_url": "https://hongdaekkeutclinic.com/lifting.html",
    "h1": "홍대 리프팅 — 리프팅 / 탄력",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/lifting.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/lifting.html\", \"name\": \"홍대 리프팅 | 끗 한의원 — 온다·볼뉴머·슈링크·인모드\", \"description\": \"홍대 리프팅. 온다, 볼뉴머, 슈링크 유니버스, 인모드 — 탄력은 더하고 통증은 줄이는 리프팅·탄력 시술. 끗 한의원, 일요일 진료, 홍대입구역 3분. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"리프팅\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"리프팅\", \"item\": \"https://hongdaekkeutclinic.com/lifting.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -2044,7 +2062,9 @@
    "canonical": "https://hongdaekkeutclinic.com/scar-center.html",
    "og_url": "https://hongdaekkeutclinic.com/scar-center.html",
    "h1": "홍대 흉터 치료 — 흉터재생센터",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/scar-center.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/scar-center.html\", \"name\": \"흉터재생센터 | 홍대 끗 한의원 — 흉터 복원 솔루션\", \"description\": \"오래된 흉터도 포기하지 않도록, 연령대별 흉터 복원 솔루션. 홍대 끗 한의원 흉터재생센터. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"흉터재생센터\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"흉터재생센터\", \"item\": \"https://hongdaekkeutclinic.com/scar-center.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -2101,7 +2121,9 @@
    "canonical": "https://hongdaekkeutclinic.com/skinbooster.html",
    "og_url": "https://hongdaekkeutclinic.com/skinbooster.html",
    "h1": "홍대 스킨부스터 — 스킨부스터",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/skinbooster.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/skinbooster.html\", \"name\": \"홍대 스킨부스터 | 끗 한의원 — 높은 생착률\", \"description\": \"홍대 스킨부스터. 높은 생착률로 피부 재생 인자를 직접 주입, 흉터 치료와 색소 완화. 끗 한의원, 일요일 진료. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"스킨부스터\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"스킨부스터\", \"item\": \"https://hongdaekkeutclinic.com/skinbooster.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -2152,7 +2174,9 @@
    "canonical": "https://hongdaekkeutclinic.com/skincare.html",
    "og_url": "https://hongdaekkeutclinic.com/skincare.html",
    "h1": "홍대 스킨케어 — 스킨케어",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/skincare.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/skincare.html\", \"name\": \"홍대 스킨케어 | 끗 한의원 — 희석 없는 피부 관리\", \"description\": \"홍대 스킨케어. 피부 노화 예방과 트러블 제거까지, 피부의 건강과 아름다움을 함께 관리합니다. 끗 한의원, 일요일 진료. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"스킨케어\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"스킨케어\", \"item\": \"https://hongdaekkeutclinic.com/skincare.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -6651,7 +6675,9 @@
    "canonical": "https://hongdaekkeutclinic.com/toning.html",
    "og_url": "https://hongdaekkeutclinic.com/toning.html",
    "h1": "홍대 기미 색소 토닝 — 미백 / 색소 / 기미 / 홍조",
-   "jsonld": [],
+   "jsonld": [
+    "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"MedicalClinic\", \"@id\": \"https://hongdaekkeutclinic.com/#clinic\", \"name\": \"홍대 끗 한의원\", \"url\": \"https://hongdaekkeutclinic.com\", \"telephone\": \"02-324-8880\"}, {\"@type\": \"MedicalWebPage\", \"@id\": \"https://hongdaekkeutclinic.com/toning.html#webpage\", \"url\": \"https://hongdaekkeutclinic.com/toning.html\", \"name\": \"홍대 미백·기미·색소 토닝 | 끗 한의원 — 듀얼 토닝·레이저 토닝\", \"description\": \"홍대 기미·색소·홍조 치료. 전문 장비와 섬세한 시술로 다양한 깊이의 색소를 효과적으로. 듀얼 토닝, 레이저 토닝. 끗 한의원, 일요일 진료. 홍대·합정·신촌 피부 시술, 끗 한의원.\", \"inLanguage\": \"ko\", \"isPartOf\": {\"@id\": \"https://hongdaekkeutclinic.com/#website\"}, \"publisher\": {\"@id\": \"https://hongdaekkeutclinic.com/#clinic\"}, \"audience\": {\"@type\": \"MedicalAudience\", \"audienceType\": \"Patient\"}, \"about\": {\"@type\": \"MedicalTherapy\", \"name\": \"미백·기미·색소 토닝\"}}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"홈\", \"item\": \"https://hongdaekkeutclinic.com/index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"시술 안내\", \"item\": \"https://hongdaekkeutclinic.com/treatments.html\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"미백·기미·색소 토닝\", \"item\": \"https://hongdaekkeutclinic.com/toning.html\"}]}]}"
+   ],
    "hrefs": [
     "#",
     "about.html",
@@ -6869,5 +6895,5 @@
   }
  },
  "sitemap_md5": "e7d76538b6",
- "robots_md5": "3507097af9"
+ "robots_md5": "d632321a56"
 }
